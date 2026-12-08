@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Is F1 Decided Before the Race Starts?</title>
+    <link href="style.css" type="text/css" rel="stylesheet" />
+    <script src="https://d3js.org/d3.v5.min.js"></script>
+</head>
+
+<body>
+    <div id="page">
+
+        <!-- Title -->
+        <header>
+            <img id="logo" src="images/f1logo.webp" alt="Formula 1 logo" />
+            <h1>Is F1 decided before the race starts?</h1>
+            <p class="intro">
+                Every Formula 1 race starts from a grid set in qualifying. If the driver on
+                <strong>pole position</strong> (P1 on the grid) usually wins, the race itself
+                barely matters. This page looks at 1,125 Grands Prix from 1950 to 2024 to see how much
+                the starting position decides the result, and whether rule changes meant to help
+                overtaking actually worked.
+            </p>
+        </header>
+
+        <!-- View 1: season trend line chart -->
+        <section class="card">
+            <div class="card-head">
+                <div>
+                    <h2>1. How has overtaking evolved over time?</h2>
+                    <p class="hint">Each dot is one season and shows, on average, how many places each finisher ended up
+                        from where they started (0 = everyone finished where they started).
+                        <strong>Drag across the chart</strong> to pick a range of years for the heatmap below.
+                        <strong>Click a dot</strong> to see that season's races.
+                        To clear the selection, <strong>double-click the chart</strong>, press <strong>Esc</strong>,
+                        or use the button.</p>
+                </div>
+                <div class="controls brush-controls" id="brushControls">
+                    <span id="brushStatus"></span>
+                    <button id="clearBrush">&#10005; Clear selection</button>
+                </div>
+            </div>
+            <svg id="lineChart" width="1140" height="380"></svg>
+        </section>
+
+        <!-- View 2 and View 3 side by side -->
+        <div class="row">
+            <section class="card" id="heatCard">
+                <div class="card-head">
+                    <div>
+                        <h2>2. Where do drivers finish, given where they start?</h2>
+                        <p class="hint" id="heatSubtitle"></p>
+                    </div>
+                </div>
+                <div class="controls inline">
+                    <label for="circuitSelect">Circuit</label>
+                    <select id="circuitSelect">
+                        <option value="all">All circuits</option>
+                    </select>
+                    <button id="resetYears">Reset years</button>
+                </div>
+                <p id="heatSummary" class="summary"></p>
+                <svg id="heatmap" width="560" height="500"></svg>
+                <div id="heatLegend"></div>
+            </section>
+
+            <section class="card" id="seasonCard">
+                <div class="card-head">
+                    <h2>3. One season, race by race</h2>
+                    <div class="controls">
+                        <label for="seasonSelect">Season</label>
+                        <select id="seasonSelect"></select>
+                    </div>
+                </div>
+                <p class="hint">Each dot is a race, placed by where the winner started. Pick a season here
+                    or click a dot in viz 1.
+                    <strong>Click any race</strong> for its details.</p>
+                <svg id="seasonStrip" width="540" height="250"></svg>
+                <div class="legend-row">
+                    <span class="swatch pole"></span> Won from pole
+                    <span class="swatch notpole"></span> Won from further back
+                </div>
+
+                <!-- Details on demand -->
+                <div id="details">
+                    <h3 id="dName">Pick a race</h3>
+                    <table>
+                        <tr><td>Date</td><td id="dDate">-</td></tr>
+                        <tr><td>Circuit</td><td id="dCircuit">-</td></tr>
+                        <tr><td>Winner</td><td id="dWinner">-</td></tr>
+                        <tr><td>Winner started</td><td id="dGrid">-</td></tr>
+                        <tr><td>Pole sitter</td><td id="dPole">-</td></tr>
+                        <tr><td>Places changed per finisher</td><td id="dChange">-</td></tr>
+                        <tr><td>Did not finish</td><td id="dDnf">-</td></tr>
+                    </table>
+                </div>
+            </section>
+        </div>
+
+        <footer>
+            Data: Ergast F1 data via Kaggle, "Formula 1 World Championship (1950 - 2024)" by Rohan Rao.
+        </footer>
+    </div>
+
+    <!-- tooltip -->
+    <div id="tooltip"></div>
+
+    <script type="text/javascript" src="main.js"></script>
+</body>
+
+</html>

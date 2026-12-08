@@ -1,0 +1,1126 @@
+raceId,year,round,name,date,circuitId,circuit,winner,team,winnerGrid,pole,avgChange,starters,dnfs
+833,1950,1,British Grand Prix,1950-05-13,9,Silverstone Circuit,Nino Farina,Alfa Romeo,1,Nino Farina,5.42,23,11
+834,1950,2,Monaco Grand Prix,1950-05-21,6,Circuit de Monaco,Juan Fangio,Alfa Romeo,1,Juan Fangio,6.71,21,14
+835,1950,3,Indianapolis 500,1950-05-30,19,Indianapolis Motor Speedway,Johnnie Parsons,Kurtis Kraft,5,Walt Faulkner,6.92,35,10
+836,1950,4,Swiss Grand Prix,1950-06-04,66,Circuit Bremgarten,Nino Farina,Alfa Romeo,2,Juan Fangio,5.45,18,7
+837,1950,5,Belgian Grand Prix,1950-06-18,13,Circuit de Spa-Francorchamps,Juan Fangio,Alfa Romeo,2,Nino Farina,2.7,14,4
+838,1950,6,French Grand Prix,1950-07-02,55,Reims-Gueux,Juan Fangio,Alfa Romeo,1,Juan Fangio,5.2,20,10
+839,1950,7,Italian Grand Prix,1950-09-03,14,Autodromo Nazionale di Monza,Nino Farina,Alfa Romeo,3,Juan Fangio,6.75,29,21
+825,1951,1,Swiss Grand Prix,1951-05-27,66,Circuit Bremgarten,Juan Fangio,Alfa Romeo,1,Juan Fangio,3.21,21,7
+826,1951,2,Indianapolis 500,1951-05-30,19,Indianapolis Motor Speedway,Lee Wallard,Kurtis Kraft,2,Duke Nalon,9.89,34,25
+827,1951,3,Belgian Grand Prix,1951-06-17,13,Circuit de Spa-Francorchamps,Nino Farina,Alfa Romeo,2,Juan Fangio,3.56,13,4
+828,1951,4,French Grand Prix,1951-07-01,55,Reims-Gueux,Luigi Fagioli,Alfa Romeo,7,Juan Fangio,5.43,26,12
+829,1951,5,British Grand Prix,1951-07-14,9,Silverstone Circuit,José Froilán González,Ferrari,1,José Froilán González,3.15,20,7
+830,1951,6,German Grand Prix,1951-07-29,20,Nürburgring,Alberto Ascari,Ferrari,1,Alberto Ascari,4.0,22,11
+831,1951,7,Italian Grand Prix,1951-09-16,14,Autodromo Nazionale di Monza,Alberto Ascari,Ferrari,3,Juan Fangio,4.2,23,13
+832,1951,8,Spanish Grand Prix,1951-10-28,67,Circuit de Pedralbes,Juan Fangio,Alfa Romeo,2,Alberto Ascari,3.4,20,10
+817,1952,1,Swiss Grand Prix,1952-05-18,66,Circuit Bremgarten,Piero Taruffi,Ferrari,2,Nino Farina,6.25,22,14
+818,1952,2,Indianapolis 500,1952-05-30,19,Indianapolis Motor Speedway,Troy Ruttman,Kuzma,7,Fred Agabashian,8.1,33,12
+819,1952,3,Belgian Grand Prix,1952-06-22,13,Circuit de Spa-Francorchamps,Alberto Ascari,Ferrari,1,Alberto Ascari,4.33,22,7
+820,1952,4,French Grand Prix,1952-07-06,53,Rouen-Les-Essarts,Alberto Ascari,Ferrari,1,Alberto Ascari,2.92,22,9
+821,1952,5,British Grand Prix,1952-07-19,9,Silverstone Circuit,Alberto Ascari,Ferrari,2,Nino Farina,5.64,31,9
+822,1952,6,German Grand Prix,1952-08-03,20,Nürburgring,Alberto Ascari,Ferrari,1,Alberto Ascari,7.33,30,18
+823,1952,7,Dutch Grand Prix,1952-08-17,39,Circuit Park Zandvoort,Alberto Ascari,Ferrari,1,Alberto Ascari,2.2,19,9
+824,1952,8,Italian Grand Prix,1952-09-07,14,Autodromo Nazionale di Monza,Alberto Ascari,Ferrari,1,Alberto Ascari,5.0,24,9
+808,1953,1,Argentine Grand Prix,1953-01-18,25,Autódromo Juan y Oscar Gálvez,Alberto Ascari,Ferrari,1,Alberto Ascari,2.5,17,7
+809,1953,2,Indianapolis 500,1953-05-30,19,Indianapolis Motor Speedway,Bill Vukovich,Kurtis Kraft,1,Bill Vukovich,8.41,47,20
+810,1953,3,Dutch Grand Prix,1953-06-07,39,Circuit Park Zandvoort,Alberto Ascari,Ferrari,1,Alberto Ascari,4.0,20,10
+811,1953,4,Belgian Grand Prix,1953-06-21,13,Circuit de Spa-Francorchamps,Alberto Ascari,Ferrari,2,Juan Fangio,4.55,21,10
+812,1953,5,French Grand Prix,1953-07-05,55,Reims-Gueux,Mike Hawthorn,Ferrari,7,Alberto Ascari,4.13,25,10
+813,1953,6,British Grand Prix,1953-07-18,9,Silverstone Circuit,Alberto Ascari,Ferrari,1,Alberto Ascari,5.2,27,17
+814,1953,7,German Grand Prix,1953-08-02,20,Nürburgring,Nino Farina,Ferrari,3,Alberto Ascari,7.71,36,19
+815,1953,8,Swiss Grand Prix,1953-08-23,66,Circuit Bremgarten,Alberto Ascari,Ferrari,2,Juan Fangio,4.0,22,12
+816,1953,9,Italian Grand Prix,1953-09-13,14,Autodromo Nazionale di Monza,Juan Fangio,Maserati,2,Alberto Ascari,6.41,31,14
+799,1954,1,Argentine Grand Prix,1954-01-17,25,Autódromo Juan y Oscar Gálvez,Juan Fangio,Maserati,3,Nino Farina,3.44,18,9
+800,1954,2,Indianapolis 500,1954-05-31,19,Indianapolis Motor Speedway,Bill Vukovich,Kurtis Kraft,19,Jack McGrath,10.62,55,23
+801,1954,3,Belgian Grand Prix,1954-06-20,13,Circuit de Spa-Francorchamps,Juan Fangio,Maserati,1,Juan Fangio,3.25,15,7
+802,1954,4,French Grand Prix,1954-07-04,55,Reims-Gueux,Juan Fangio,Mercedes,1,Juan Fangio,5.17,21,15
+803,1954,5,British Grand Prix,1954-07-17,9,Silverstone Circuit,José Froilán González,Ferrari,2,Juan Fangio,7.0,34,19
+804,1954,6,German Grand Prix,1954-08-01,20,Nürburgring,Juan Fangio,Mercedes,1,Juan Fangio,5.45,24,13
+805,1954,7,Swiss Grand Prix,1954-08-22,66,Circuit Bremgarten,Juan Fangio,Mercedes,2,José Froilán González,4.0,16,8
+806,1954,8,Italian Grand Prix,1954-09-05,14,Autodromo Nazionale di Monza,Juan Fangio,Mercedes,1,Juan Fangio,6.92,22,10
+807,1954,9,Spanish Grand Prix,1954-10-24,67,Circuit de Pedralbes,Mike Hawthorn,Ferrari,3,Alberto Ascari,6.0,22,13
+792,1955,1,Argentine Grand Prix,1955-01-16,25,Autódromo Juan y Oscar Gálvez,Juan Fangio,Mercedes,3,José Froilán González,4.69,35,19
+793,1955,2,Monaco Grand Prix,1955-05-22,6,Circuit de Monaco,Maurice Trintignant,Ferrari,9,Juan Fangio,6.55,23,12
+794,1955,3,Indianapolis 500,1955-05-30,19,Indianapolis Motor Speedway,Bob Sweikert,Kurtis Kraft,14,Jerry Hoyt,8.12,35,19
+795,1955,4,Belgian Grand Prix,1955-06-05,13,Circuit de Spa-Francorchamps,Juan Fangio,Mercedes,2,Eugenio Castellotti,3.3,14,4
+796,1955,5,Dutch Grand Prix,1955-06-19,39,Circuit Park Zandvoort,Juan Fangio,Mercedes,1,Juan Fangio,2.45,16,5
+797,1955,6,British Grand Prix,1955-07-16,58,Aintree,Stirling Moss,Mercedes,1,Stirling Moss,4.91,28,17
+798,1955,7,Italian Grand Prix,1955-09-11,14,Autodromo Nazionale di Monza,Juan Fangio,Mercedes,1,Juan Fangio,4.9,22,12
+784,1956,1,Argentine Grand Prix,1956-01-22,25,Autódromo Juan y Oscar Gálvez,Luigi Musso,Ferrari,3,Juan Fangio,4.89,16,7
+785,1956,2,Monaco Grand Prix,1956-05-13,6,Circuit de Monaco,Stirling Moss,Maserati,2,Juan Fangio,4.45,17,6
+786,1956,3,Indianapolis 500,1956-05-30,19,Indianapolis Motor Speedway,Pat Flaherty,Watson,1,Pat Flaherty,10.47,34,15
+787,1956,4,Belgian Grand Prix,1956-06-03,13,Circuit de Spa-Francorchamps,Peter Collins,Ferrari,3,Juan Fangio,4.78,16,7
+788,1956,5,French Grand Prix,1956-07-01,55,Reims-Gueux,Peter Collins,Ferrari,3,Juan Fangio,5.31,22,9
+789,1956,6,British Grand Prix,1956-07-14,9,Silverstone Circuit,Juan Fangio,Ferrari,2,Stirling Moss,9.15,30,17
+790,1956,7,German Grand Prix,1956-08-05,20,Nürburgring,Juan Fangio,Ferrari,1,Juan Fangio,5.6,19,14
+791,1956,8,Italian Grand Prix,1956-09-02,14,Autodromo Nazionale di Monza,Stirling Moss,Maserati,6,Juan Fangio,9.54,28,15
+776,1957,1,Argentine Grand Prix,1957-01-13,25,Autódromo Juan y Oscar Gálvez,Juan Fangio,Maserati,2,Stirling Moss,4.38,17,4
+777,1957,2,Monaco Grand Prix,1957-05-19,6,Circuit de Monaco,Juan Fangio,Maserati,1,Juan Fangio,4.67,18,12
+778,1957,3,Indianapolis 500,1957-05-30,19,Indianapolis Motor Speedway,Sam Hanks,Epperly,13,Pat O'Connor,9.35,33,16
+779,1957,4,French Grand Prix,1957-07-07,53,Rouen-Les-Essarts,Juan Fangio,Maserati,1,Juan Fangio,3.38,16,8
+780,1957,5,British Grand Prix,1957-07-20,58,Aintree,Tony Brooks,Vanwall,3,Stirling Moss,5.8,22,12
+781,1957,6,German Grand Prix,1957-08-04,20,Nürburgring,Juan Fangio,Maserati,1,Juan Fangio,2.8,24,9
+782,1957,7,Pescara Grand Prix,1957-08-18,65,Pescara Circuit,Stirling Moss,Vanwall,2,Juan Fangio,3.29,16,9
+783,1957,8,Italian Grand Prix,1957-09-08,14,Autodromo Nazionale di Monza,Stirling Moss,Vanwall,2,Stuart Lewis-Evans,4.77,20,7
+765,1958,1,Argentine Grand Prix,1958-01-19,25,Autódromo Juan y Oscar Gálvez,Stirling Moss,Cooper,7,Juan Fangio,2.11,10,1
+766,1958,2,Monaco Grand Prix,1958-05-18,6,Circuit de Monaco,Maurice Trintignant,Cooper,5,Tony Brooks,5.5,16,10
+767,1958,3,Dutch Grand Prix,1958-05-26,39,Circuit Park Zandvoort,Stirling Moss,Vanwall,2,Stuart Lewis-Evans,3.45,17,6
+768,1958,4,Indianapolis 500,1958-05-30,19,Indianapolis Motor Speedway,Jimmy Bryan,Epperly,7,Dick Rathmann,11.31,33,20
+769,1958,5,Belgian Grand Prix,1958-06-15,13,Circuit de Spa-Francorchamps,Tony Brooks,Vanwall,5,Mike Hawthorn,5.1,19,9
+770,1958,6,French Grand Prix,1958-07-06,55,Reims-Gueux,Mike Hawthorn,Ferrari,1,Mike Hawthorn,5.82,22,11
+771,1958,7,British Grand Prix,1958-07-19,9,Silverstone Circuit,Peter Collins,Ferrari,6,Stirling Moss,3.22,20,11
+772,1958,8,German Grand Prix,1958-08-03,20,Nürburgring,Tony Brooks,Vanwall,2,Mike Hawthorn,4.91,25,14
+773,1958,9,Portuguese Grand Prix,1958-08-24,59,Circuito da Boavista,Stirling Moss,Vanwall,1,Stirling Moss,0.67,15,6
+774,1958,10,Italian Grand Prix,1958-09-07,14,Autodromo Nazionale di Monza,Tony Brooks,Vanwall,2,Stirling Moss,5.5,22,14
+775,1958,11,Moroccan Grand Prix,1958-10-19,64,Ain Diab,Stirling Moss,Vanwall,2,Mike Hawthorn,5.56,25,9
+756,1959,1,Monaco Grand Prix,1959-05-10,6,Circuit de Monaco,Jack Brabham,Cooper-Climax,3,Stirling Moss,3.0,16,10
+757,1959,2,Indianapolis 500,1959-05-30,19,Indianapolis Motor Speedway,Rodger Ward,Watson,6,Johnny Thomson,6.62,33,17
+758,1959,3,Dutch Grand Prix,1959-05-31,39,Circuit Park Zandvoort,Jo Bonnier,BRM,1,Jo Bonnier,3.1,15,5
+759,1959,4,French Grand Prix,1959-07-05,55,Reims-Gueux,Tony Brooks,Ferrari,1,Tony Brooks,5.27,21,10
+760,1959,5,British Grand Prix,1959-07-18,58,Aintree,Jack Brabham,Cooper-Climax,1,Jack Brabham,4.15,24,11
+761,1959,6,German Grand Prix,1959-08-02,61,AVUS,Tony Brooks,Ferrari,1,Tony Brooks,3.43,15,8
+762,1959,7,Portuguese Grand Prix,1959-08-23,62,Monsanto Park Circuit,Stirling Moss,Cooper-Climax,1,Stirling Moss,2.8,16,6
+763,1959,8,Italian Grand Prix,1959-09-13,14,Autodromo Nazionale di Monza,Stirling Moss,Cooper-Climax,1,Stirling Moss,2.6,21,6
+764,1959,9,United States Grand Prix,1959-12-12,63,Sebring International Raceway,Bruce McLaren,Cooper-Climax,10,Stirling Moss,4.0,18,11
+746,1960,1,Argentine Grand Prix,1960-02-07,25,Autódromo Juan y Oscar Gálvez,Bruce McLaren,Cooper-Climax,13,Stirling Moss,4.87,23,8
+747,1960,2,Monaco Grand Prix,1960-05-29,6,Circuit de Monaco,Stirling Moss,Team Lotus,1,Stirling Moss,2.56,16,7
+748,1960,3,Indianapolis 500,1960-05-30,19,Indianapolis Motor Speedway,Jim Rathmann,Watson,2,Eddie Sachs,9.64,33,0
+749,1960,4,Dutch Grand Prix,1960-06-06,39,Circuit Park Zandvoort,Jack Brabham,Cooper-Climax,2,Stirling Moss,5.0,17,9
+750,1960,5,Belgian Grand Prix,1960-06-19,13,Circuit de Spa-Francorchamps,Jack Brabham,Cooper-Climax,1,Jack Brabham,4.67,19,13
+751,1960,6,French Grand Prix,1960-07-03,55,Reims-Gueux,Jack Brabham,Cooper-Climax,1,Jack Brabham,6.5,23,11
+752,1960,7,British Grand Prix,1960-07-16,9,Silverstone Circuit,Jack Brabham,Cooper-Climax,1,Jack Brabham,5.0,24,8
+753,1960,8,Portuguese Grand Prix,1960-08-14,59,Circuito da Boavista,Jack Brabham,Cooper-Climax,3,John Surtees,4.43,15,8
+754,1960,9,Italian Grand Prix,1960-09-04,14,Autodromo Nazionale di Monza,Phil Hill,Ferrari,1,Phil Hill,2.5,16,6
+755,1960,10,United States Grand Prix,1960-11-20,60,Riverside International Raceway,Stirling Moss,Team Lotus,1,Stirling Moss,5.38,23,7
+738,1961,1,Monaco Grand Prix,1961-05-14,6,Circuit de Monaco,Stirling Moss,Lotus-Climax,1,Stirling Moss,3.62,16,3
+739,1961,2,Dutch Grand Prix,1961-05-22,39,Circuit Park Zandvoort,Wolfgang von Trips,Ferrari,2,Phil Hill,2.27,15,0
+740,1961,3,Belgian Grand Prix,1961-06-18,13,Circuit de Spa-Francorchamps,Phil Hill,Ferrari,1,Phil Hill,2.23,21,8
+741,1961,4,French Grand Prix,1961-07-02,55,Reims-Gueux,Giancarlo Baghetti,Ferrari,12,Phil Hill,7.47,26,11
+742,1961,5,British Grand Prix,1961-07-15,58,Aintree,Wolfgang von Trips,Ferrari,4,Phil Hill,5.29,31,14
+743,1961,6,German Grand Prix,1961-08-06,20,Nürburgring,Stirling Moss,Lotus-Climax,3,Phil Hill,5.25,26,10
+744,1961,7,Italian Grand Prix,1961-09-10,14,Autodromo Nazionale di Monza,Phil Hill,Ferrari,4,Wolfgang von Trips,11.33,32,20
+745,1961,8,United States Grand Prix,1961-10-08,46,Watkins Glen,Innes Ireland,Lotus-Climax,8,Jack Brabham,4.08,20,8
+729,1962,1,Dutch Grand Prix,1962-05-20,39,Circuit Park Zandvoort,Graham Hill,BRM,2,John Surtees,6.0,20,11
+730,1962,2,Monaco Grand Prix,1962-06-03,6,Circuit de Monaco,Bruce McLaren,Cooper-Climax,3,Jim Clark,5.62,16,8
+731,1962,3,Belgian Grand Prix,1962-06-17,13,Circuit de Spa-Francorchamps,Jim Clark,Lotus-Climax,13,Graham Hill,6.36,19,8
+732,1962,4,French Grand Prix,1962-07-08,53,Rouen-Les-Essarts,Dan Gurney,Porsche,6,Jim Clark,5.56,17,8
+733,1962,5,British Grand Prix,1962-07-21,58,Aintree,Jim Clark,Lotus-Climax,1,Jim Clark,4.25,21,5
+734,1962,6,German Grand Prix,1962-08-05,20,Nürburgring,Graham Hill,BRM,2,Dan Gurney,3.31,26,10
+735,1962,7,Italian Grand Prix,1962-09-16,14,Autodromo Nazionale di Monza,Graham Hill,BRM,2,Jim Clark,5.21,21,7
+736,1962,8,United States Grand Prix,1962-10-07,46,Watkins Glen,Jim Clark,Lotus-Climax,1,Jim Clark,3.15,18,5
+737,1962,9,South African Grand Prix,1962-12-29,56,Prince George Circuit,Graham Hill,BRM,2,Jim Clark,3.27,17,6
+719,1963,1,Monaco Grand Prix,1963-05-26,6,Circuit de Monaco,Graham Hill,BRM,2,Jim Clark,3.89,15,6
+720,1963,2,Belgian Grand Prix,1963-06-09,13,Circuit de Spa-Francorchamps,Jim Clark,Lotus-Climax,8,Graham Hill,6.25,20,12
+721,1963,3,Dutch Grand Prix,1963-06-23,39,Circuit Park Zandvoort,Jim Clark,Lotus-Climax,1,Jim Clark,5.09,19,8
+722,1963,4,French Grand Prix,1963-06-30,55,Reims-Gueux,Jim Clark,Lotus-Climax,1,Jim Clark,4.69,19,6
+723,1963,5,British Grand Prix,1963-07-20,9,Silverstone Circuit,Jim Clark,Lotus-Climax,1,Jim Clark,5.54,23,10
+724,1963,6,German Grand Prix,1963-08-04,20,Nürburgring,John Surtees,Ferrari,2,Jim Clark,5.5,22,12
+725,1963,7,Italian Grand Prix,1963-09-08,14,Autodromo Nazionale di Monza,Jim Clark,Lotus-Climax,3,John Surtees,6.44,20,4
+726,1963,8,United States Grand Prix,1963-10-06,46,Watkins Glen,Graham Hill,BRM,1,Graham Hill,4.64,21,10
+727,1963,9,Mexican Grand Prix,1963-10-27,32,Autódromo Hermanos Rodríguez,Jim Clark,Lotus-Climax,1,Jim Clark,3.64,21,10
+728,1963,10,South African Grand Prix,1963-12-28,56,Prince George Circuit,Jim Clark,Lotus-Climax,1,Jim Clark,4.07,20,6
+709,1964,1,Monaco Grand Prix,1964-05-10,6,Circuit de Monaco,Graham Hill,BRM,3,Jim Clark,4.5,16,6
+710,1964,2,Dutch Grand Prix,1964-05-24,39,Circuit Park Zandvoort,Jim Clark,Lotus-Climax,2,Dan Gurney,3.23,17,4
+711,1964,3,Belgian Grand Prix,1964-06-14,13,Circuit de Spa-Francorchamps,Jim Clark,Lotus-Climax,6,Dan Gurney,4.7,18,8
+712,1964,4,French Grand Prix,1964-06-28,53,Rouen-Les-Essarts,Dan Gurney,Brabham-Climax,2,Jim Clark,2.75,17,5
+713,1964,5,British Grand Prix,1964-07-11,38,Brands Hatch,Jim Clark,Lotus-Climax,1,Jim Clark,3.86,25,11
+714,1964,6,German Grand Prix,1964-08-02,20,Nürburgring,John Surtees,Ferrari,1,John Surtees,5.71,22,8
+715,1964,7,Austrian Grand Prix,1964-08-23,57,Zeltweg,Lorenzo Bandini,Ferrari,7,Graham Hill,7.33,20,11
+716,1964,8,Italian Grand Prix,1964-09-06,14,Autodromo Nazionale di Monza,John Surtees,Ferrari,1,John Surtees,4.47,20,5
+717,1964,9,United States Grand Prix,1964-10-04,46,Watkins Glen,Graham Hill,BRM,4,Jim Clark,6.88,20,12
+718,1964,10,Mexican Grand Prix,1964-10-25,32,Autódromo Hermanos Rodríguez,Dan Gurney,Brabham-Climax,2,Jim Clark,3.23,19,6
+699,1965,1,South African Grand Prix,1965-01-01,56,Prince George Circuit,Jim Clark,Lotus-Climax,1,Jim Clark,4.13,20,5
+700,1965,2,Monaco Grand Prix,1965-05-30,6,Circuit de Monaco,Graham Hill,BRM,1,Graham Hill,1.9,16,6
+701,1965,3,Belgian Grand Prix,1965-06-13,13,Circuit de Spa-Francorchamps,Jim Clark,Lotus-Climax,2,Graham Hill,3.43,19,5
+702,1965,4,French Grand Prix,1965-06-27,51,Charade Circuit,Jim Clark,Lotus-Climax,1,Jim Clark,3.67,17,8
+703,1965,5,British Grand Prix,1965-07-10,9,Silverstone Circuit,Jim Clark,Lotus-Climax,1,Jim Clark,3.5,21,7
+704,1965,6,Dutch Grand Prix,1965-07-18,39,Circuit Park Zandvoort,Jim Clark,Lotus-Climax,2,Graham Hill,2.46,17,4
+705,1965,7,German Grand Prix,1965-08-01,20,Nürburgring,Jim Clark,Lotus-Climax,1,Jim Clark,3.75,19,11
+706,1965,8,Italian Grand Prix,1965-09-12,14,Autodromo Nazionale di Monza,Jackie Stewart,BRM,3,Jim Clark,4.79,23,9
+707,1965,9,United States Grand Prix,1965-10-03,46,Watkins Glen,Graham Hill,BRM,1,Graham Hill,3.92,18,5
+708,1965,10,Mexican Grand Prix,1965-10-24,32,Autódromo Hermanos Rodríguez,Richie Ginther,Honda,3,Jim Clark,4.5,17,9
+690,1966,1,Monaco Grand Prix,1966-05-22,6,Circuit de Monaco,Jackie Stewart,BRM,3,Jim Clark,4.5,16,12
+691,1966,2,Belgian Grand Prix,1966-06-12,13,Circuit de Spa-Francorchamps,John Surtees,Ferrari,1,John Surtees,1.0,15,10
+692,1966,3,French Grand Prix,1966-07-03,55,Reims-Gueux,Jack Brabham,Brabham-Repco,4,Lorenzo Bandini,4.38,17,9
+693,1966,4,British Grand Prix,1966-07-16,38,Brands Hatch,Jack Brabham,Brabham-Repco,1,Jack Brabham,4.0,20,9
+694,1966,5,Dutch Grand Prix,1966-07-24,39,Circuit Park Zandvoort,Jack Brabham,Brabham-Repco,1,Jack Brabham,4.56,17,8
+695,1966,6,German Grand Prix,1966-08-07,20,Nürburgring,Jack Brabham,Brabham-Repco,5,Jim Clark,3.5,18,10
+696,1966,7,Italian Grand Prix,1966-09-04,14,Autodromo Nazionale di Monza,Ludovico Scarfiotti,Ferrari,2,Mike Parkes,6.44,20,11
+697,1966,8,United States Grand Prix,1966-10-02,46,Watkins Glen,Jim Clark,Lotus-BRM,2,Jack Brabham,6.17,19,13
+698,1966,9,Mexican Grand Prix,1966-10-23,32,Autódromo Hermanos Rodríguez,John Surtees,Cooper-Maserati,1,John Surtees,3.88,18,10
+679,1967,1,South African Grand Prix,1967-01-02,30,Kyalami,Pedro Rodríguez,Cooper-Maserati,4,Jack Brabham,3.5,18,12
+680,1967,2,Monaco Grand Prix,1967-05-07,6,Circuit de Monaco,Denny Hulme,Brabham-Repco,4,Jack Brabham,7.17,16,10
+681,1967,3,Dutch Grand Prix,1967-06-04,39,Circuit Park Zandvoort,Jim Clark,Lotus-Ford,8,Graham Hill,5.5,17,7
+682,1967,4,Belgian Grand Prix,1967-06-18,13,Circuit de Spa-Francorchamps,Dan Gurney,Eagle-Weslake,2,Jim Clark,4.8,18,8
+683,1967,5,French Grand Prix,1967-07-02,54,Le Mans,Jack Brabham,Brabham-Repco,2,Graham Hill,5.0,15,9
+684,1967,6,British Grand Prix,1967-07-15,9,Silverstone Circuit,Jim Clark,Lotus-Ford,1,Jim Clark,4.0,20,10
+685,1967,7,German Grand Prix,1967-08-06,20,Nürburgring,Denny Hulme,Brabham-Repco,2,Jim Clark,7.09,24,13
+686,1967,8,Canadian Grand Prix,1967-08-27,48,Mosport International Raceway,Jack Brabham,Brabham-Repco,7,Jim Clark,3.36,17,6
+687,1967,9,Italian Grand Prix,1967-09-10,14,Autodromo Nazionale di Monza,John Surtees,Honda,9,Jim Clark,5.14,18,11
+688,1967,10,United States Grand Prix,1967-10-01,46,Watkins Glen,Jim Clark,Lotus-Ford,2,Graham Hill,4.71,18,11
+689,1967,11,Mexican Grand Prix,1967-10-22,32,Autódromo Hermanos Rodríguez,Jim Clark,Lotus-Ford,1,Jim Clark,5.08,19,7
+667,1968,1,South African Grand Prix,1968-01-01,30,Kyalami,Jim Clark,Lotus-Ford,1,Jim Clark,4.44,23,14
+668,1968,2,Spanish Grand Prix,1968-05-12,45,Jarama,Graham Hill,Lotus-Ford,6,Chris Amon,4.8,13,8
+669,1968,3,Monaco Grand Prix,1968-05-26,6,Circuit de Monaco,Graham Hill,Lotus-Ford,1,Graham Hill,6.2,16,11
+670,1968,4,Belgian Grand Prix,1968-06-09,13,Circuit de Spa-Francorchamps,Bruce McLaren,McLaren-Ford,6,Chris Amon,4.5,18,10
+671,1968,5,Dutch Grand Prix,1968-06-23,39,Circuit Park Zandvoort,Jackie Stewart,Matra-Ford,5,Chris Amon,6.67,19,10
+672,1968,6,French Grand Prix,1968-07-07,53,Rouen-Les-Essarts,Jacky Ickx,Ferrari,3,Jochen Rindt,3.91,17,6
+673,1968,7,British Grand Prix,1968-07-20,38,Brands Hatch,Jo Siffert,Lotus-Ford,4,Graham Hill,4.5,20,12
+674,1968,8,German Grand Prix,1968-08-04,20,Nürburgring,Jackie Stewart,Matra-Ford,6,Jacky Ickx,4.07,20,6
+675,1968,9,Italian Grand Prix,1968-09-08,14,Autodromo Nazionale di Monza,Denny Hulme,McLaren-Ford,7,John Surtees,9.5,20,14
+676,1968,10,Canadian Grand Prix,1968-09-22,52,Circuit Mont-Tremblant,Denny Hulme,McLaren-Ford,6,Jochen Rindt,6.17,20,14
+677,1968,11,United States Grand Prix,1968-10-06,46,Watkins Glen,Jackie Stewart,Matra-Ford,2,Mario Andretti,3.67,19,13
+678,1968,12,Mexican Grand Prix,1968-11-03,32,Autódromo Hermanos Rodríguez,Graham Hill,Lotus-Ford,3,Jo Siffert,6.8,21,11
+656,1969,1,South African Grand Prix,1969-03-01,30,Kyalami,Jackie Stewart,Matra-Ford,4,Jack Brabham,5.0,18,10
+657,1969,2,Spanish Grand Prix,1969-05-04,49,Montjuïc,Jackie Stewart,Matra-Ford,4,Jochen Rindt,5.33,14,8
+658,1969,3,Monaco Grand Prix,1969-05-18,6,Circuit de Monaco,Graham Hill,Lotus-Ford,4,Jackie Stewart,5.57,16,9
+659,1969,4,Dutch Grand Prix,1969-06-21,39,Circuit Park Zandvoort,Jackie Stewart,Matra-Ford,2,Jochen Rindt,3.0,15,5
+660,1969,5,French Grand Prix,1969-07-06,51,Charade Circuit,Jackie Stewart,Matra-Ford,1,Jackie Stewart,2.89,13,4
+661,1969,6,British Grand Prix,1969-07-19,9,Silverstone Circuit,Jackie Stewart,Matra-Ford,2,Jochen Rindt,3.8,17,7
+662,1969,7,German Grand Prix,1969-08-03,20,Nürburgring,Jacky Ickx,Brabham-Ford,1,Jacky Ickx,2.5,14,8
+663,1969,8,Italian Grand Prix,1969-09-07,14,Autodromo Nazionale di Monza,Jackie Stewart,Matra-Ford,3,Jochen Rindt,2.4,15,5
+664,1969,9,Canadian Grand Prix,1969-09-20,48,Mosport International Raceway,Jacky Ickx,Brabham-Ford,1,Jacky Ickx,4.0,20,13
+665,1969,10,United States Grand Prix,1969-10-05,46,Watkins Glen,Jochen Rindt,Lotus-Ford,1,Jochen Rindt,7.83,18,12
+666,1969,11,Mexican Grand Prix,1969-10-19,32,Autódromo Hermanos Rodríguez,Denny Hulme,McLaren-Ford,4,Jack Brabham,3.55,17,6
+643,1970,1,South African Grand Prix,1970-03-07,30,Kyalami,Jack Brabham,Brabham,3,Jackie Stewart,6.69,23,10
+644,1970,2,Spanish Grand Prix,1970-04-19,45,Jarama,Jackie Stewart,March,3,Jack Brabham,8.8,17,12
+645,1970,3,Monaco Grand Prix,1970-05-10,6,Circuit de Monaco,Jochen Rindt,Team Lotus,8,Jackie Stewart,5.25,16,8
+646,1970,4,Belgian Grand Prix,1970-06-07,13,Circuit de Spa-Francorchamps,Pedro Rodríguez,BRM,6,Jackie Stewart,4.75,17,9
+647,1970,5,Dutch Grand Prix,1970-06-21,39,Circuit Park Zandvoort,Jochen Rindt,Team Lotus,1,Jochen Rindt,2.91,20,9
+648,1970,6,French Grand Prix,1970-07-05,51,Charade Circuit,Jochen Rindt,Team Lotus,6,Jacky Ickx,5.71,20,6
+649,1970,7,British Grand Prix,1970-07-18,38,Brands Hatch,Jochen Rindt,Team Lotus,1,Jochen Rindt,6.22,23,14
+650,1970,8,German Grand Prix,1970-08-02,10,Hockenheimring,Jochen Rindt,Team Lotus,2,Jacky Ickx,5.33,21,12
+651,1970,9,Austrian Grand Prix,1970-08-16,70,Red Bull Ring,Jacky Ickx,Ferrari,3,Jochen Rindt,6.2,24,9
+652,1970,10,Italian Grand Prix,1970-09-06,14,Autodromo Nazionale di Monza,Clay Regazzoni,Ferrari,3,Jacky Ickx,6.5,20,12
+653,1970,11,Canadian Grand Prix,1970-09-20,52,Circuit Mont-Tremblant,Jacky Ickx,Ferrari,2,Jackie Stewart,2.5,20,10
+654,1970,12,United States Grand Prix,1970-10-04,46,Watkins Glen,Emerson Fittipaldi,Team Lotus,3,Jacky Ickx,5.21,24,10
+655,1970,13,Mexican Grand Prix,1970-10-25,32,Autódromo Hermanos Rodríguez,Jacky Ickx,Ferrari,3,Clay Regazzoni,3.56,18,9
+632,1971,1,South African Grand Prix,1971-03-06,30,Kyalami,Mario Andretti,Ferrari,4,Jackie Stewart,4.62,25,12
+633,1971,2,Spanish Grand Prix,1971-04-18,49,Montjuïc,Jackie Stewart,Tyrrell,4,Jacky Ickx,4.09,22,11
+634,1971,3,Monaco Grand Prix,1971-05-23,6,Circuit de Monaco,Jackie Stewart,Tyrrell,1,Jackie Stewart,4.9,18,8
+635,1971,4,Dutch Grand Prix,1971-06-20,39,Circuit Park Zandvoort,Jacky Ickx,Ferrari,1,Jacky Ickx,3.92,23,11
+636,1971,5,French Grand Prix,1971-07-04,34,Circuit Paul Ricard,Jackie Stewart,Tyrrell,1,Jackie Stewart,5.31,23,10
+637,1971,6,British Grand Prix,1971-07-17,9,Silverstone Circuit,Jackie Stewart,Tyrrell,2,Clay Regazzoni,5.17,24,12
+638,1971,7,German Grand Prix,1971-08-01,20,Nürburgring,Jackie Stewart,Tyrrell,1,Jackie Stewart,4.58,22,10
+639,1971,8,Austrian Grand Prix,1971-08-15,70,Red Bull Ring,Jo Siffert,BRM,1,Jo Siffert,4.92,22,10
+640,1971,9,Italian Grand Prix,1971-09-05,14,Autodromo Nazionale di Monza,Peter Gethin,BRM,11,Chris Amon,6.8,24,14
+641,1971,10,Canadian Grand Prix,1971-09-19,48,Mosport International Raceway,Jackie Stewart,Tyrrell,1,Jackie Stewart,3.81,25,9
+642,1971,11,United States Grand Prix,1971-10-03,46,Watkins Glen,François Cevert,Tyrrell,5,Jackie Stewart,6.82,29,12
+620,1972,1,Argentine Grand Prix,1972-01-23,25,Autódromo Juan y Oscar Gálvez,Jackie Stewart,Tyrrell,2,Carlos Reutemann,5.18,22,11
+621,1972,2,South African Grand Prix,1972-03-04,30,Kyalami,Denny Hulme,McLaren,5,Jackie Stewart,6.71,26,9
+622,1972,3,Spanish Grand Prix,1972-05-01,45,Jarama,Emerson Fittipaldi,Team Lotus,3,Jacky Ickx,7.82,25,14
+623,1972,4,Monaco Grand Prix,1972-05-14,6,Circuit de Monaco,Jean-Pierre Beltoise,BRM,4,Emerson Fittipaldi,6.12,25,8
+624,1972,5,Belgian Grand Prix,1972-06-04,50,Nivelles-Baulers,Emerson Fittipaldi,Team Lotus,1,Emerson Fittipaldi,5.21,25,11
+625,1972,6,French Grand Prix,1972-07-02,51,Charade Circuit,Jackie Stewart,Tyrrell,3,Chris Amon,5.05,24,5
+626,1972,7,British Grand Prix,1972-07-15,38,Brands Hatch,Emerson Fittipaldi,Team Lotus,2,Jacky Ickx,6.0,26,13
+627,1972,8,German Grand Prix,1972-07-30,20,Nürburgring,Jacky Ickx,Ferrari,1,Jacky Ickx,8.0,27,12
+628,1972,9,Austrian Grand Prix,1972-08-13,70,Red Bull Ring,Emerson Fittipaldi,Team Lotus,1,Emerson Fittipaldi,4.79,25,11
+629,1972,10,Italian Grand Prix,1972-09-10,14,Autodromo Nazionale di Monza,Emerson Fittipaldi,Team Lotus,4,Jacky Ickx,6.38,25,12
+630,1972,11,Canadian Grand Prix,1972-09-24,48,Mosport International Raceway,Jackie Stewart,Tyrrell,5,Peter Revson,4.92,24,11
+631,1972,12,United States Grand Prix,1972-10-08,46,Watkins Glen,Jackie Stewart,Tyrrell,1,Jackie Stewart,6.58,31,12
+605,1973,1,Argentine Grand Prix,1973-01-28,25,Autódromo Juan y Oscar Gálvez,Emerson Fittipaldi,Team Lotus,2,Clay Regazzoni,3.9,19,9
+606,1973,2,Brazilian Grand Prix,1973-02-11,18,Autódromo José Carlos Pace,Emerson Fittipaldi,Team Lotus,2,Ronnie Peterson,5.0,20,8
+607,1973,3,South African Grand Prix,1973-03-03,30,Kyalami,Jackie Stewart,Tyrrell,16,Denny Hulme,7.73,25,14
+608,1973,4,Spanish Grand Prix,1973-04-29,49,Montjuïc,Emerson Fittipaldi,Team Lotus,7,Ronnie Peterson,5.67,22,10
+609,1973,5,Belgian Grand Prix,1973-05-20,40,Zolder,Jackie Stewart,Tyrrell,6,Ronnie Peterson,6.82,23,12
+610,1973,6,Monaco Grand Prix,1973-06-03,6,Circuit de Monaco,Jackie Stewart,Tyrrell,1,Jackie Stewart,5.73,25,14
+611,1973,7,Swedish Grand Prix,1973-06-17,47,Scandinavian Raceway,Denny Hulme,McLaren,6,Ronnie Peterson,3.5,21,7
+612,1973,8,French Grand Prix,1973-07-01,34,Circuit Paul Ricard,Ronnie Peterson,Team Lotus,5,Jackie Stewart,5.19,25,9
+613,1973,9,British Grand Prix,1973-07-14,9,Silverstone Circuit,Peter Revson,McLaren,3,Ronnie Peterson,5.23,29,16
+614,1973,10,Dutch Grand Prix,1973-07-29,39,Circuit Park Zandvoort,Jackie Stewart,Tyrrell,2,Ronnie Peterson,5.36,24,13
+615,1973,11,German Grand Prix,1973-08-05,20,Nürburgring,Jackie Stewart,Tyrrell,1,Jackie Stewart,4.75,22,6
+616,1973,12,Austrian Grand Prix,1973-08-19,70,Red Bull Ring,Ronnie Peterson,Team Lotus,2,Emerson Fittipaldi,5.3,23,13
+617,1973,13,Italian Grand Prix,1973-09-09,14,Autodromo Nazionale di Monza,Ronnie Peterson,Team Lotus,1,Ronnie Peterson,5.27,24,9
+618,1973,14,Canadian Grand Prix,1973-09-23,48,Mosport International Raceway,Peter Revson,McLaren,2,Ronnie Peterson,5.39,26,8
+619,1973,15,United States Grand Prix,1973-10-07,46,Watkins Glen,Ronnie Peterson,Team Lotus,1,Ronnie Peterson,5.75,27,11
+590,1974,1,Argentine Grand Prix,1974-01-13,25,Autódromo Juan y Oscar Gálvez,Denny Hulme,McLaren,10,Ronnie Peterson,8.0,25,12
+591,1974,2,Brazilian Grand Prix,1974-01-27,18,Autódromo José Carlos Pace,Emerson Fittipaldi,McLaren,1,Emerson Fittipaldi,5.41,25,8
+592,1974,3,South African Grand Prix,1974-03-30,30,Kyalami,Carlos Reutemann,Brabham,4,Niki Lauda,6.16,27,8
+593,1974,4,Spanish Grand Prix,1974-04-28,45,Jarama,Niki Lauda,Ferrari,1,Niki Lauda,5.07,25,11
+594,1974,5,Belgian Grand Prix,1974-05-12,50,Nivelles-Baulers,Emerson Fittipaldi,McLaren,4,Clay Regazzoni,7.5,31,13
+595,1974,6,Monaco Grand Prix,1974-05-26,6,Circuit de Monaco,Ronnie Peterson,Team Lotus,3,Niki Lauda,8.0,27,18
+596,1974,7,Swedish Grand Prix,1974-06-09,47,Scandinavian Raceway,Jody Scheckter,Tyrrell,2,Patrick Depailler,6.09,26,15
+597,1974,8,Dutch Grand Prix,1974-06-23,39,Circuit Park Zandvoort,Niki Lauda,Ferrari,1,Niki Lauda,3.0,25,13
+598,1974,9,French Grand Prix,1974-07-07,41,Dijon-Prenois,Ronnie Peterson,Team Lotus,2,Niki Lauda,3.88,22,6
+599,1974,10,British Grand Prix,1974-07-20,38,Brands Hatch,Jody Scheckter,Tyrrell,3,Niki Lauda,6.07,25,11
+600,1974,11,German Grand Prix,1974-08-04,20,Nürburgring,Clay Regazzoni,Ferrari,2,Niki Lauda,6.93,26,11
+601,1974,12,Austrian Grand Prix,1974-08-18,70,Red Bull Ring,Carlos Reutemann,Brabham,2,Niki Lauda,8.33,25,13
+602,1974,13,Italian Grand Prix,1974-09-08,14,Autodromo Nazionale di Monza,Ronnie Peterson,Team Lotus,7,Niki Lauda,8.0,25,14
+603,1974,14,Canadian Grand Prix,1974-09-22,48,Mosport International Raceway,Emerson Fittipaldi,McLaren,1,Emerson Fittipaldi,5.31,26,10
+604,1974,15,United States Grand Prix,1974-10-06,46,Watkins Glen,Carlos Reutemann,Brabham,1,Carlos Reutemann,4.92,27,15
+576,1975,1,Argentine Grand Prix,1975-01-12,25,Autódromo Juan y Oscar Gálvez,Emerson Fittipaldi,McLaren,5,Jean-Pierre Jarier,4.29,23,9
+577,1975,2,Brazilian Grand Prix,1975-01-26,18,Autódromo José Carlos Pace,Carlos Pace,Brabham,6,Jean-Pierre Jarier,4.2,23,8
+578,1975,3,South African Grand Prix,1975-03-01,30,Kyalami,Jody Scheckter,Tyrrell,3,Carlos Pace,6.59,26,9
+579,1975,4,Spanish Grand Prix,1975-04-27,49,Montjuïc,Jochen Mass,McLaren,11,Niki Lauda,9.12,26,18
+580,1975,5,Monaco Grand Prix,1975-05-11,6,Circuit de Monaco,Niki Lauda,Ferrari,1,Niki Lauda,3.89,18,9
+581,1975,6,Belgian Grand Prix,1975-05-25,40,Zolder,Niki Lauda,Ferrari,1,Niki Lauda,5.67,24,12
+582,1975,7,Swedish Grand Prix,1975-06-08,47,Scandinavian Raceway,Niki Lauda,Ferrari,5,Vittorio Brambilla,6.82,26,9
+583,1975,8,Dutch Grand Prix,1975-06-22,39,Circuit Park Zandvoort,James Hunt,Hesketh,3,Niki Lauda,5.44,24,8
+584,1975,9,French Grand Prix,1975-07-06,34,Circuit Paul Ricard,Niki Lauda,Ferrari,1,Niki Lauda,5.33,26,8
+585,1975,10,British Grand Prix,1975-07-19,9,Silverstone Circuit,Emerson Fittipaldi,McLaren,7,Tom Pryce,5.47,26,7
+586,1975,11,German Grand Prix,1975-08-03,20,Nürburgring,Carlos Reutemann,Brabham,10,Niki Lauda,11.1,25,15
+587,1975,12,Austrian Grand Prix,1975-08-17,70,Red Bull Ring,Vittorio Brambilla,March,8,Niki Lauda,5.35,28,11
+588,1975,13,Italian Grand Prix,1975-09-07,14,Autodromo Nazionale di Monza,Clay Regazzoni,Ferrari,2,Niki Lauda,6.29,26,12
+589,1975,14,United States Grand Prix,1975-10-05,46,Watkins Glen,Niki Lauda,Ferrari,1,Niki Lauda,5.2,24,14
+560,1976,1,Brazilian Grand Prix,1976-01-25,18,Autódromo José Carlos Pace,Niki Lauda,Ferrari,2,James Hunt,6.07,22,8
+561,1976,2,South African Grand Prix,1976-03-06,30,Kyalami,Niki Lauda,Ferrari,2,James Hunt,4.82,25,8
+562,1976,3,United States Grand Prix West,1976-03-28,43,Long Beach,Clay Regazzoni,Ferrari,1,Clay Regazzoni,4.7,20,10
+563,1976,4,Spanish Grand Prix,1976-05-02,45,Jarama,James Hunt,McLaren,1,James Hunt,7.31,24,11
+564,1976,5,Belgian Grand Prix,1976-05-16,40,Zolder,Niki Lauda,Ferrari,1,Niki Lauda,6.83,26,14
+565,1976,6,Monaco Grand Prix,1976-05-30,6,Circuit de Monaco,Niki Lauda,Ferrari,1,Niki Lauda,4.14,20,6
+566,1976,7,Swedish Grand Prix,1976-06-13,47,Scandinavian Raceway,Jody Scheckter,Tyrrell,1,Jody Scheckter,3.33,26,11
+567,1976,8,French Grand Prix,1976-07-04,34,Circuit Paul Ricard,James Hunt,McLaren,1,James Hunt,5.32,27,8
+568,1976,9,British Grand Prix,1976-07-18,38,Brands Hatch,Niki Lauda,Ferrari,1,Niki Lauda,10.89,26,17
+569,1976,10,German Grand Prix,1976-08-01,20,Nürburgring,James Hunt,McLaren,1,James Hunt,7.07,26,11
+570,1976,11,Austrian Grand Prix,1976-08-15,70,Red Bull Ring,John Watson,Penske,2,James Hunt,6.25,25,13
+571,1976,12,Dutch Grand Prix,1976-08-29,39,Circuit Park Zandvoort,James Hunt,McLaren,2,Ronnie Peterson,5.58,26,14
+572,1976,13,Italian Grand Prix,1976-09-12,14,Autodromo Nazionale di Monza,Ronnie Peterson,March,8,Jacques Laffite,4.74,26,7
+573,1976,14,Canadian Grand Prix,1976-10-03,48,Mosport International Raceway,James Hunt,McLaren,1,James Hunt,3.6,24,4
+574,1976,15,United States Grand Prix,1976-10-10,46,Watkins Glen,James Hunt,McLaren,1,James Hunt,6.21,26,12
+575,1976,16,Japanese Grand Prix,1976-10-24,16,Fuji Speedway,Mario Andretti,Team Lotus,1,Mario Andretti,7.18,25,14
+543,1977,1,Argentine Grand Prix,1977-01-09,25,Autódromo Juan y Oscar Gálvez,Jody Scheckter,Wolf,11,James Hunt,6.43,21,14
+544,1977,2,Brazilian Grand Prix,1977-01-23,18,Autódromo José Carlos Pace,Carlos Reutemann,Ferrari,2,James Hunt,7.57,22,15
+545,1977,3,South African Grand Prix,1977-03-05,30,Kyalami,Niki Lauda,Ferrari,3,James Hunt,4.87,23,8
+546,1977,4,United States Grand Prix West,1977-04-03,43,Long Beach,Mario Andretti,Team Lotus,2,Niki Lauda,4.0,22,11
+547,1977,5,Spanish Grand Prix,1977-05-08,45,Jarama,Mario Andretti,Team Lotus,1,Mario Andretti,6.79,25,11
+548,1977,6,Monaco Grand Prix,1977-05-22,6,Circuit de Monaco,Jody Scheckter,Wolf,2,John Watson,4.75,20,8
+549,1977,7,Belgian Grand Prix,1977-06-05,40,Zolder,Gunnar Nilsson,Team Lotus,3,Mario Andretti,8.29,26,12
+550,1977,8,Swedish Grand Prix,1977-06-19,47,Scandinavian Raceway,Jacques Laffite,Ligier,8,Mario Andretti,6.68,24,5
+551,1977,9,French Grand Prix,1977-07-03,41,Dijon-Prenois,Mario Andretti,Team Lotus,1,Mario Andretti,3.38,22,9
+552,1977,10,British Grand Prix,1977-07-16,9,Silverstone Circuit,James Hunt,McLaren,1,James Hunt,5.4,26,11
+553,1977,11,German Grand Prix,1977-07-31,10,Hockenheimring,Niki Lauda,Ferrari,3,Jody Scheckter,5.4,24,14
+554,1977,12,Austrian Grand Prix,1977-08-14,70,Red Bull Ring,Alan Jones,Shadow,14,Niki Lauda,6.59,26,9
+555,1977,13,Dutch Grand Prix,1977-08-28,39,Circuit Park Zandvoort,Niki Lauda,Ferrari,4,Mario Andretti,8.38,26,13
+556,1977,14,Italian Grand Prix,1977-09-11,14,Autodromo Nazionale di Monza,Mario Andretti,Team Lotus,4,James Hunt,7.0,24,15
+557,1977,15,United States Grand Prix,1977-10-02,46,Watkins Glen,James Hunt,McLaren,1,James Hunt,6.63,26,7
+558,1977,16,Canadian Grand Prix,1977-10-09,48,Mosport International Raceway,Jody Scheckter,Wolf,9,Mario Andretti,7.58,25,13
+559,1977,17,Japanese Grand Prix,1977-10-23,16,Fuji Speedway,James Hunt,McLaren,2,Mario Andretti,5.42,23,11
+527,1978,1,Argentine Grand Prix,1978-01-15,25,Autódromo Juan y Oscar Gálvez,Mario Andretti,Team Lotus,1,Mario Andretti,4.17,24,6
+528,1978,2,Brazilian Grand Prix,1978-01-29,36,Autódromo Internacional Nelson Piquet,Carlos Reutemann,Ferrari,4,Ronnie Peterson,7.36,24,13
+529,1978,3,South African Grand Prix,1978-03-04,30,Kyalami,Ronnie Peterson,Team Lotus,12,Niki Lauda,9.25,26,14
+530,1978,4,United States Grand Prix West,1978-04-02,43,Long Beach,Carlos Reutemann,Ferrari,1,Carlos Reutemann,5.08,22,10
+531,1978,5,Monaco Grand Prix,1978-05-07,6,Circuit de Monaco,Patrick Depailler,Tyrrell,5,Carlos Reutemann,5.45,20,9
+532,1978,6,Belgian Grand Prix,1978-05-21,40,Zolder,Mario Andretti,Team Lotus,1,Mario Andretti,6.85,24,11
+533,1978,7,Spanish Grand Prix,1978-06-04,45,Jarama,Mario Andretti,Team Lotus,1,Mario Andretti,5.0,24,9
+534,1978,8,Swedish Grand Prix,1978-06-17,47,Scandinavian Raceway,Niki Lauda,Brabham,3,Mario Andretti,6.07,24,9
+535,1978,9,French Grand Prix,1978-07-02,34,Circuit Paul Ricard,Mario Andretti,Team Lotus,2,John Watson,5.0,26,8
+536,1978,10,British Grand Prix,1978-07-16,38,Brands Hatch,Carlos Reutemann,Ferrari,8,Ronnie Peterson,9.2,26,16
+537,1978,11,German Grand Prix,1978-07-30,10,Hockenheimring,Mario Andretti,Team Lotus,1,Mario Andretti,5.82,24,13
+538,1978,12,Austrian Grand Prix,1978-08-13,70,Red Bull Ring,Ronnie Peterson,Team Lotus,1,Ronnie Peterson,7.33,26,17
+539,1978,13,Dutch Grand Prix,1978-08-27,39,Circuit Park Zandvoort,Mario Andretti,Team Lotus,1,Mario Andretti,2.92,26,14
+540,1978,14,Italian Grand Prix,1978-09-10,14,Autodromo Nazionale di Monza,Niki Lauda,Brabham,4,Mario Andretti,6.64,24,10
+541,1978,15,United States Grand Prix,1978-10-01,46,Watkins Glen,Carlos Reutemann,Ferrari,2,Mario Andretti,6.31,26,10
+542,1978,16,Canadian Grand Prix,1978-10-08,7,Circuit Gilles Villeneuve,Gilles Villeneuve,Ferrari,3,Jean-Pierre Jarier,6.08,22,10
+512,1979,1,Argentine Grand Prix,1979-01-21,25,Autódromo Juan y Oscar Gálvez,Jacques Laffite,Ligier,1,Jacques Laffite,4.91,25,14
+513,1979,2,Brazilian Grand Prix,1979-02-04,18,Autódromo José Carlos Pace,Jacques Laffite,Ligier,1,Jacques Laffite,4.07,24,9
+514,1979,3,South African Grand Prix,1979-03-03,30,Kyalami,Gilles Villeneuve,Ferrari,3,Jean-Pierre Jabouille,5.23,24,11
+515,1979,4,United States Grand Prix West,1979-04-08,43,Long Beach,Gilles Villeneuve,Ferrari,1,Gilles Villeneuve,3.67,24,15
+516,1979,5,Spanish Grand Prix,1979-04-29,45,Jarama,Patrick Depailler,Ligier,2,Jacques Laffite,5.36,24,10
+517,1979,6,Belgian Grand Prix,1979-05-13,40,Zolder,Jody Scheckter,Ferrari,7,Jacques Laffite,7.64,24,13
+518,1979,7,Monaco Grand Prix,1979-05-27,6,Circuit de Monaco,Jody Scheckter,Ferrari,1,Jody Scheckter,6.0,20,14
+519,1979,8,French Grand Prix,1979-07-01,41,Dijon-Prenois,Jean-Pierre Jabouille,Renault,1,Jean-Pierre Jabouille,3.89,24,6
+520,1979,9,British Grand Prix,1979-07-14,9,Silverstone Circuit,Clay Regazzoni,Williams,4,Alan Jones,6.64,24,10
+521,1979,10,German Grand Prix,1979-07-29,10,Hockenheimring,Alan Jones,Williams,2,Jean-Pierre Jabouille,5.33,24,12
+522,1979,11,Austrian Grand Prix,1979-08-12,70,Red Bull Ring,Alan Jones,Williams,2,René Arnoux,3.7,24,14
+523,1979,12,Dutch Grand Prix,1979-08-26,39,Circuit Park Zandvoort,Alan Jones,Williams,2,René Arnoux,8.43,24,17
+524,1979,13,Italian Grand Prix,1979-09-09,14,Autodromo Nazionale di Monza,Jody Scheckter,Ferrari,3,Jean-Pierre Jabouille,6.0,24,10
+525,1979,14,Canadian Grand Prix,1979-09-30,7,Circuit Gilles Villeneuve,Alan Jones,Williams,1,Alan Jones,4.6,24,14
+526,1979,15,United States Grand Prix,1979-10-07,46,Watkins Glen,Gilles Villeneuve,Ferrari,3,Alan Jones,8.86,24,17
+498,1980,1,Argentine Grand Prix,1980-01-13,25,Autódromo Juan y Oscar Gálvez,Alan Jones,Williams,1,Alan Jones,8.57,24,17
+499,1980,2,Brazilian Grand Prix,1980-01-27,18,Autódromo José Carlos Pace,René Arnoux,Renault,6,Jean-Pierre Jabouille,7.69,24,8
+500,1980,3,South African Grand Prix,1980-03-01,30,Kyalami,René Arnoux,Renault,2,Jean-Pierre Jabouille,6.0,24,11
+501,1980,4,United States Grand Prix West,1980-03-30,43,Long Beach,Nelson Piquet,Brabham,1,Nelson Piquet,8.2,24,14
+502,1980,5,Belgian Grand Prix,1980-05-04,40,Zolder,Didier Pironi,Ligier,2,Alan Jones,4.17,24,12
+503,1980,6,Monaco Grand Prix,1980-05-18,6,Circuit de Monaco,Carlos Reutemann,Williams,2,Didier Pironi,5.44,20,11
+504,1980,7,French Grand Prix,1980-06-29,34,Circuit Paul Ricard,Alan Jones,Williams,4,Jacques Laffite,4.92,24,12
+505,1980,8,British Grand Prix,1980-07-13,38,Brands Hatch,Alan Jones,Williams,3,Didier Pironi,6.62,24,11
+506,1980,9,German Grand Prix,1980-08-10,10,Hockenheimring,Jacques Laffite,Ligier,5,Alan Jones,5.81,24,8
+507,1980,10,Austrian Grand Prix,1980-08-17,70,Red Bull Ring,Jean-Pierre Jabouille,Renault,2,René Arnoux,4.5,24,8
+508,1980,11,Dutch Grand Prix,1980-08-31,39,Circuit Park Zandvoort,Nelson Piquet,Brabham,5,René Arnoux,5.0,24,13
+509,1980,12,Italian Grand Prix,1980-09-14,21,Autodromo Enzo e Dino Ferrari,Nelson Piquet,Brabham,5,René Arnoux,7.38,24,11
+510,1980,13,Canadian Grand Prix,1980-09-28,7,Circuit Gilles Villeneuve,Alan Jones,Williams,2,Nelson Piquet,5.33,24,12
+511,1980,14,United States Grand Prix,1980-10-05,46,Watkins Glen,Alan Jones,Williams,5,Bruno Giacomelli,4.82,25,14
+483,1981,1,United States Grand Prix West,1981-03-15,43,Long Beach,Alan Jones,Williams,2,Riccardo Patrese,5.25,24,16
+484,1981,2,Brazilian Grand Prix,1981-03-29,36,Autódromo Internacional Nelson Piquet,Carlos Reutemann,Williams,2,Nelson Piquet,7.0,24,11
+485,1981,3,Argentine Grand Prix,1981-04-12,25,Autódromo Juan y Oscar Gálvez,Nelson Piquet,Brabham,1,Nelson Piquet,5.38,24,11
+486,1981,4,San Marino Grand Prix,1981-05-03,21,Autodromo Enzo e Dino Ferrari,Nelson Piquet,Brabham,5,Gilles Villeneuve,5.85,24,11
+487,1981,5,Belgian Grand Prix,1981-05-17,40,Zolder,Carlos Reutemann,Williams,1,Carlos Reutemann,5.62,24,11
+488,1981,6,Monaco Grand Prix,1981-05-31,6,Circuit de Monaco,Gilles Villeneuve,Ferrari,2,Nelson Piquet,8.0,20,13
+489,1981,7,Spanish Grand Prix,1981-06-21,45,Jarama,Gilles Villeneuve,Ferrari,7,Jacques Laffite,4.38,24,8
+490,1981,8,French Grand Prix,1981-07-05,41,Dijon-Prenois,Alain Prost,Renault,3,René Arnoux,4.53,24,7
+491,1981,9,British Grand Prix,1981-07-18,9,Silverstone Circuit,John Watson,McLaren,5,René Arnoux,9.73,24,13
+492,1981,10,German Grand Prix,1981-08-02,10,Hockenheimring,Nelson Piquet,Brabham,6,Alain Prost,6.73,24,9
+493,1981,11,Austrian Grand Prix,1981-08-16,70,Red Bull Ring,Jacques Laffite,Ligier,4,René Arnoux,3.73,24,13
+494,1981,12,Dutch Grand Prix,1981-08-30,39,Circuit Park Zandvoort,Alain Prost,Renault,1,Alain Prost,9.0,24,14
+495,1981,13,Italian Grand Prix,1981-09-13,14,Autodromo Nazionale di Monza,Alain Prost,Renault,3,René Arnoux,4.9,24,14
+496,1981,14,Canadian Grand Prix,1981-09-27,7,Circuit Gilles Villeneuve,Jacques Laffite,Ligier,10,Nelson Piquet,7.67,24,12
+497,1981,15,Caesars Palace Grand Prix,1981-10-17,44,Las Vegas Street Circuit,Alan Jones,Williams,2,Carlos Reutemann,4.15,24,11
+467,1982,1,South African Grand Prix,1982-01-23,30,Kyalami,Alain Prost,Renault,5,René Arnoux,6.28,26,8
+468,1982,2,Brazilian Grand Prix,1982-03-21,36,Autódromo Internacional Nelson Piquet,Alain Prost,Renault,1,Alain Prost,9.3,26,16
+469,1982,3,United States Grand Prix West,1982-04-04,43,Long Beach,Niki Lauda,McLaren,2,Andrea de Cesaris,9.7,26,16
+470,1982,4,San Marino Grand Prix,1982-04-25,21,Autodromo Enzo e Dino Ferrari,Didier Pironi,Ferrari,4,René Arnoux,4.0,14,9
+471,1982,5,Belgian Grand Prix,1982-05-09,40,Zolder,John Watson,McLaren,10,Alain Prost,9.67,26,17
+472,1982,6,Monaco Grand Prix,1982-05-23,6,Circuit de Monaco,Riccardo Patrese,Brabham,2,René Arnoux,5.0,20,10
+473,1982,7,Detroit Grand Prix,1982-06-06,37,Detroit Street Circuit,John Watson,McLaren,17,Alain Prost,8.36,26,15
+474,1982,8,Canadian Grand Prix,1982-06-13,7,Circuit Gilles Villeneuve,Nelson Piquet,Brabham,4,Didier Pironi,6.18,26,15
+475,1982,9,Dutch Grand Prix,1982-07-03,39,Circuit Park Zandvoort,Didier Pironi,Ferrari,4,René Arnoux,5.27,26,11
+476,1982,10,British Grand Prix,1982-07-18,38,Brands Hatch,Niki Lauda,McLaren,5,Keke Rosberg,7.4,26,16
+477,1982,11,French Grand Prix,1982-07-25,34,Circuit Paul Ricard,René Arnoux,Renault,1,René Arnoux,4.12,26,10
+478,1982,12,German Grand Prix,1982-08-08,10,Hockenheimring,Patrick Tambay,Ferrari,5,Didier Pironi,8.18,26,15
+479,1982,13,Austrian Grand Prix,1982-08-15,70,Red Bull Ring,Elio de Angelis,Team Lotus,7,Nelson Piquet,7.78,26,17
+480,1982,14,Swiss Grand Prix,1982-08-29,41,Dijon-Prenois,Keke Rosberg,Williams,8,Alain Prost,5.62,26,10
+481,1982,15,Italian Grand Prix,1982-09-12,14,Autodromo Nazionale di Monza,René Arnoux,Renault,6,Mario Andretti,7.58,26,14
+482,1982,16,Caesars Palace Grand Prix,1982-09-25,44,Las Vegas Street Circuit,Michele Alboreto,Tyrrell,3,Alain Prost,7.23,27,14
+452,1983,1,Brazilian Grand Prix,1983-03-13,36,Autódromo Internacional Nelson Piquet,Nelson Piquet,Brabham,4,Keke Rosberg,8.07,26,12
+453,1983,2,United States Grand Prix West,1983-03-27,43,Long Beach,John Watson,McLaren,22,Patrick Tambay,7.23,26,13
+454,1983,3,French Grand Prix,1983-04-17,34,Circuit Paul Ricard,Alain Prost,Renault,1,Alain Prost,6.08,26,13
+455,1983,4,San Marino Grand Prix,1983-05-01,21,Autodromo Enzo e Dino Ferrari,Patrick Tambay,Ferrari,3,René Arnoux,6.83,26,14
+456,1983,5,Monaco Grand Prix,1983-05-15,6,Circuit de Monaco,Keke Rosberg,Williams,5,Alain Prost,5.71,20,13
+457,1983,6,Belgian Grand Prix,1983-05-22,13,Circuit de Spa-Francorchamps,Alain Prost,Renault,1,Alain Prost,6.0,26,12
+458,1983,7,Detroit Grand Prix,1983-06-05,37,Detroit Street Circuit,Michele Alboreto,Tyrrell,6,René Arnoux,8.54,26,13
+459,1983,8,Canadian Grand Prix,1983-06-12,7,Circuit Gilles Villeneuve,René Arnoux,Ferrari,1,René Arnoux,6.2,26,16
+460,1983,9,British Grand Prix,1983-07-16,9,Silverstone Circuit,Alain Prost,Renault,3,René Arnoux,5.88,26,9
+461,1983,10,German Grand Prix,1983-08-07,10,Hockenheimring,René Arnoux,Ferrari,2,Patrick Tambay,7.31,26,13
+462,1983,11,Austrian Grand Prix,1983-08-14,70,Red Bull Ring,Alain Prost,Renault,5,Patrick Tambay,6.69,26,13
+463,1983,12,Dutch Grand Prix,1983-08-28,39,Circuit Park Zandvoort,René Arnoux,Ferrari,10,Nelson Piquet,7.43,26,12
+464,1983,13,Italian Grand Prix,1983-09-11,14,Autodromo Nazionale di Monza,Nelson Piquet,Brabham,4,Riccardo Patrese,5.85,26,13
+465,1983,14,European Grand Prix,1983-09-25,38,Brands Hatch,Nelson Piquet,Brabham,4,Elio de Angelis,5.67,26,11
+466,1983,15,South African Grand Prix,1983-10-15,30,Kyalami,Riccardo Patrese,Brabham,3,Patrick Tambay,7.42,26,14
+436,1984,1,Brazilian Grand Prix,1984-03-25,36,Autódromo Internacional Nelson Piquet,Alain Prost,McLaren,4,Elio de Angelis,9.0,26,18
+437,1984,2,South African Grand Prix,1984-04-07,30,Kyalami,Niki Lauda,McLaren,8,Nelson Piquet,7.83,26,14
+438,1984,3,Belgian Grand Prix,1984-04-29,40,Zolder,Michele Alboreto,Ferrari,1,Michele Alboreto,5.4,26,16
+439,1984,4,San Marino Grand Prix,1984-05-06,21,Autodromo Enzo e Dino Ferrari,Alain Prost,McLaren,2,Nelson Piquet,7.44,26,17
+440,1984,5,French Grand Prix,1984-05-20,41,Dijon-Prenois,Niki Lauda,McLaren,9,Patrick Tambay,6.0,26,13
+441,1984,6,Monaco Grand Prix,1984-06-03,6,Circuit de Monaco,Alain Prost,McLaren,1,Alain Prost,5.62,20,12
+442,1984,7,Canadian Grand Prix,1984-06-17,7,Circuit Gilles Villeneuve,Nelson Piquet,Brabham,1,Nelson Piquet,3.82,26,15
+443,1984,8,Detroit Grand Prix,1984-06-24,37,Detroit Street Circuit,Nelson Piquet,Brabham,1,Nelson Piquet,7.8,26,21
+444,1984,9,Dallas Grand Prix,1984-07-08,42,Fair Park,Keke Rosberg,Williams,8,Nigel Mansell,7.12,25,17
+445,1984,10,British Grand Prix,1984-07-22,38,Brands Hatch,Niki Lauda,McLaren,3,Nelson Piquet,4.92,27,15
+446,1984,11,German Grand Prix,1984-08-05,10,Hockenheimring,Alain Prost,McLaren,1,Alain Prost,5.56,26,17
+447,1984,12,Austrian Grand Prix,1984-08-19,70,Red Bull Ring,Niki Lauda,McLaren,4,Nelson Piquet,8.5,25,13
+448,1984,13,Dutch Grand Prix,1984-08-26,39,Circuit Park Zandvoort,Alain Prost,McLaren,1,Alain Prost,6.31,27,14
+449,1984,14,Italian Grand Prix,1984-09-09,14,Autodromo Nazionale di Monza,Niki Lauda,McLaren,4,Nelson Piquet,10.6,26,16
+450,1984,15,European Grand Prix,1984-10-07,20,Nürburgring,Alain Prost,McLaren,2,Nelson Piquet,5.64,26,15
+451,1984,16,Portuguese Grand Prix,1984-10-21,27,Autódromo do Estoril,Alain Prost,McLaren,2,Nelson Piquet,4.76,27,10
+420,1985,1,Brazilian Grand Prix,1985-04-07,36,Autódromo Internacional Nelson Piquet,Alain Prost,McLaren,6,Michele Alboreto,6.0,25,12
+421,1985,2,Portuguese Grand Prix,1985-04-21,27,Autódromo do Estoril,Ayrton Senna,Team Lotus,1,Ayrton Senna,5.78,26,17
+422,1985,3,San Marino Grand Prix,1985-05-05,21,Autodromo Enzo e Dino Ferrari,Elio de Angelis,Team Lotus,3,Ayrton Senna,5.5,26,16
+423,1985,4,Monaco Grand Prix,1985-05-19,6,Circuit de Monaco,Alain Prost,McLaren,5,Ayrton Senna,5.0,20,9
+424,1985,5,Canadian Grand Prix,1985-06-16,7,Circuit Gilles Villeneuve,Michele Alboreto,Ferrari,3,Elio de Angelis,5.53,25,8
+425,1985,6,Detroit Grand Prix,1985-06-23,37,Detroit Street Circuit,Keke Rosberg,Williams,5,Ayrton Senna,6.33,25,13
+426,1985,7,French Grand Prix,1985-07-07,34,Circuit Paul Ricard,Nelson Piquet,Brabham,5,Keke Rosberg,5.73,26,11
+427,1985,8,British Grand Prix,1985-07-21,9,Silverstone Circuit,Alain Prost,McLaren,3,Keke Rosberg,7.73,26,15
+428,1985,9,German Grand Prix,1985-08-04,20,Nürburgring,Michele Alboreto,Ferrari,8,Teo Fabi,9.0,27,15
+429,1985,10,Austrian Grand Prix,1985-08-18,70,Red Bull Ring,Alain Prost,McLaren,1,Alain Prost,7.3,26,16
+430,1985,11,Dutch Grand Prix,1985-08-25,39,Circuit Park Zandvoort,Niki Lauda,McLaren,10,Nelson Piquet,5.7,26,16
+431,1985,12,Italian Grand Prix,1985-09-08,14,Autodromo Nazionale di Monza,Alain Prost,McLaren,5,Ayrton Senna,4.62,25,12
+432,1985,13,Belgian Grand Prix,1985-09-15,13,Circuit de Spa-Francorchamps,Ayrton Senna,Team Lotus,2,Alain Prost,5.0,24,11
+433,1985,14,European Grand Prix,1985-10-06,38,Brands Hatch,Nigel Mansell,Williams,3,Ayrton Senna,4.77,26,13
+434,1985,15,South African Grand Prix,1985-10-19,30,Kyalami,Nigel Mansell,Williams,1,Nigel Mansell,5.57,21,14
+435,1985,16,Australian Grand Prix,1985-11-03,29,Adelaide Street Circuit,Keke Rosberg,Williams,3,Ayrton Senna,12.12,25,17
+404,1986,1,Brazilian Grand Prix,1986-03-23,36,Autódromo Internacional Nelson Piquet,Nelson Piquet,Williams,2,Ayrton Senna,4.7,25,15
+405,1986,2,Spanish Grand Prix,1986-04-13,26,Circuito de Jerez,Ayrton Senna,Team Lotus,1,Ayrton Senna,3.75,25,17
+406,1986,3,San Marino Grand Prix,1986-04-27,21,Autodromo Enzo e Dino Ferrari,Alain Prost,McLaren,4,Ayrton Senna,4.4,26,16
+407,1986,4,Monaco Grand Prix,1986-05-11,6,Circuit de Monaco,Alain Prost,McLaren,1,Alain Prost,4.08,20,8
+408,1986,5,Belgian Grand Prix,1986-05-25,13,Circuit de Spa-Francorchamps,Nigel Mansell,Williams,5,Nelson Piquet,6.15,25,12
+409,1986,6,Canadian Grand Prix,1986-06-15,7,Circuit Gilles Villeneuve,Nigel Mansell,Williams,1,Nigel Mansell,3.58,25,13
+410,1986,7,Detroit Grand Prix,1986-06-22,37,Detroit Street Circuit,Ayrton Senna,Team Lotus,1,Ayrton Senna,5.3,26,16
+411,1986,8,French Grand Prix,1986-07-06,34,Circuit Paul Ricard,Nigel Mansell,Williams,2,Ayrton Senna,3.64,26,15
+412,1986,9,British Grand Prix,1986-07-13,38,Brands Hatch,Nigel Mansell,Williams,2,Nelson Piquet,4.67,26,17
+413,1986,10,German Grand Prix,1986-07-27,10,Hockenheimring,Nelson Piquet,Williams,5,Keke Rosberg,5.67,26,14
+414,1986,11,Hungarian Grand Prix,1986-08-10,11,Hungaroring,Nelson Piquet,Williams,2,Ayrton Senna,4.7,26,16
+415,1986,12,Austrian Grand Prix,1986-08-17,70,Red Bull Ring,Alain Prost,McLaren,5,Teo Fabi,9.18,26,15
+416,1986,13,Italian Grand Prix,1986-09-07,14,Autodromo Nazionale di Monza,Nelson Piquet,Williams,6,Teo Fabi,7.0,27,17
+417,1986,14,Portuguese Grand Prix,1986-09-21,27,Autódromo do Estoril,Nigel Mansell,Williams,2,Ayrton Senna,5.69,27,14
+418,1986,15,Mexican Grand Prix,1986-10-12,32,Autódromo Hermanos Rodríguez,Gerhard Berger,Benetton,4,Ayrton Senna,6.31,25,9
+419,1986,16,Australian Grand Prix,1986-10-26,29,Adelaide Street Circuit,Alain Prost,McLaren,4,Nigel Mansell,5.4,26,16
+388,1987,1,Brazilian Grand Prix,1987-04-12,36,Autódromo Internacional Nelson Piquet,Alain Prost,McLaren,5,Nigel Mansell,5.08,23,11
+389,1987,2,San Marino Grand Prix,1987-05-03,21,Autodromo Enzo e Dino Ferrari,Nigel Mansell,Williams,2,Ayrton Senna,6.0,25,12
+390,1987,3,Belgian Grand Prix,1987-05-17,13,Circuit de Spa-Francorchamps,Alain Prost,McLaren,6,Nigel Mansell,10.3,26,16
+391,1987,4,Monaco Grand Prix,1987-05-31,6,Circuit de Monaco,Ayrton Senna,Team Lotus,2,Nigel Mansell,6.46,24,11
+392,1987,5,Detroit Grand Prix,1987-06-21,37,Detroit Street Circuit,Ayrton Senna,Team Lotus,2,Nigel Mansell,4.58,26,14
+393,1987,6,French Grand Prix,1987-07-05,34,Circuit Paul Ricard,Nigel Mansell,Williams,1,Nigel Mansell,6.67,26,17
+394,1987,7,British Grand Prix,1987-07-12,9,Silverstone Circuit,Nigel Mansell,Williams,2,Nelson Piquet,5.67,26,17
+395,1987,8,German Grand Prix,1987-07-26,10,Hockenheimring,Nelson Piquet,Williams,4,Nigel Mansell,9.29,26,19
+396,1987,9,Hungarian Grand Prix,1987-08-09,11,Hungaroring,Nelson Piquet,Williams,3,Nigel Mansell,6.5,26,12
+397,1987,10,Austrian Grand Prix,1987-08-16,70,Red Bull Ring,Nigel Mansell,Williams,2,Nelson Piquet,5.36,26,12
+398,1987,11,Italian Grand Prix,1987-09-06,14,Autodromo Nazionale di Monza,Nelson Piquet,Williams,1,Nelson Piquet,5.0,26,10
+399,1987,12,Portuguese Grand Prix,1987-09-20,27,Autódromo do Estoril,Alain Prost,McLaren,3,Gerhard Berger,5.14,26,12
+400,1987,13,Spanish Grand Prix,1987-09-27,26,Circuito de Jerez,Nigel Mansell,Williams,2,Nelson Piquet,6.31,26,10
+401,1987,14,Mexican Grand Prix,1987-10-18,32,Autódromo Hermanos Rodríguez,Nigel Mansell,Williams,1,Nigel Mansell,8.89,26,17
+402,1987,15,Japanese Grand Prix,1987-11-01,22,Suzuka Circuit,Gerhard Berger,Ferrari,1,Gerhard Berger,5.67,26,11
+403,1987,16,Australian Grand Prix,1987-11-15,29,Adelaide Street Circuit,Gerhard Berger,Ferrari,1,Gerhard Berger,8.56,27,18
+372,1988,1,Brazilian Grand Prix,1988-04-03,36,Autódromo Internacional Nelson Piquet,Alain Prost,McLaren,3,Ayrton Senna,4.11,26,17
+373,1988,2,San Marino Grand Prix,1988-05-01,21,Autodromo Enzo e Dino Ferrari,Ayrton Senna,McLaren,1,Ayrton Senna,3.83,26,8
+374,1988,3,Monaco Grand Prix,1988-05-15,6,Circuit de Monaco,Alain Prost,McLaren,2,Ayrton Senna,6.3,26,16
+375,1988,4,Mexican Grand Prix,1988-05-29,32,Autódromo Hermanos Rodríguez,Alain Prost,McLaren,2,Ayrton Senna,5.56,26,10
+376,1988,5,Canadian Grand Prix,1988-06-12,7,Circuit Gilles Villeneuve,Ayrton Senna,McLaren,1,Ayrton Senna,6.14,26,12
+377,1988,6,Detroit Grand Prix,1988-06-19,37,Detroit Street Circuit,Ayrton Senna,McLaren,1,Ayrton Senna,8.56,26,17
+378,1988,7,French Grand Prix,1988-07-03,34,Circuit Paul Ricard,Alain Prost,McLaren,1,Alain Prost,2.6,26,11
+379,1988,8,British Grand Prix,1988-07-10,9,Silverstone Circuit,Ayrton Senna,McLaren,3,Gerhard Berger,6.32,26,7
+380,1988,9,German Grand Prix,1988-07-24,10,Hockenheimring,Ayrton Senna,McLaren,1,Ayrton Senna,4.16,26,7
+381,1988,10,Hungarian Grand Prix,1988-08-07,11,Hungaroring,Ayrton Senna,McLaren,1,Ayrton Senna,5.46,26,13
+382,1988,11,Belgian Grand Prix,1988-08-28,13,Circuit de Spa-Francorchamps,Ayrton Senna,McLaren,1,Ayrton Senna,6.38,26,13
+383,1988,12,Italian Grand Prix,1988-09-11,14,Autodromo Nazionale di Monza,Gerhard Berger,Ferrari,3,Ayrton Senna,5.31,26,13
+384,1988,13,Portuguese Grand Prix,1988-09-25,27,Autódromo do Estoril,Alain Prost,McLaren,1,Alain Prost,8.08,26,14
+385,1988,14,Spanish Grand Prix,1988-10-02,26,Circuito de Jerez,Alain Prost,McLaren,2,Ayrton Senna,4.36,26,12
+386,1988,15,Japanese Grand Prix,1988-10-30,22,Suzuka Circuit,Ayrton Senna,McLaren,1,Ayrton Senna,4.88,26,9
+387,1988,16,Australian Grand Prix,1988-11-13,29,Adelaide Street Circuit,Alain Prost,McLaren,2,Ayrton Senna,5.45,26,15
+356,1989,1,Brazilian Grand Prix,1989-03-26,36,Autódromo Internacional Nelson Piquet,Nigel Mansell,Ferrari,6,Ayrton Senna,8.0,26,11
+357,1989,2,San Marino Grand Prix,1989-04-23,21,Autodromo Enzo e Dino Ferrari,Ayrton Senna,McLaren,1,Ayrton Senna,6.33,26,14
+358,1989,3,Monaco Grand Prix,1989-05-07,6,Circuit de Monaco,Ayrton Senna,McLaren,1,Ayrton Senna,6.73,26,11
+359,1989,4,Mexican Grand Prix,1989-05-28,32,Autódromo Hermanos Rodríguez,Ayrton Senna,McLaren,1,Ayrton Senna,7.2,26,11
+360,1989,5,United States Grand Prix,1989-06-04,33,Phoenix street circuit,Alain Prost,McLaren,2,Ayrton Senna,12.56,26,17
+361,1989,6,Canadian Grand Prix,1989-06-18,7,Circuit Gilles Villeneuve,Thierry Boutsen,Williams,6,Alain Prost,8.25,26,18
+362,1989,7,French Grand Prix,1989-07-09,34,Circuit Paul Ricard,Alain Prost,McLaren,1,Alain Prost,7.0,26,13
+363,1989,8,British Grand Prix,1989-07-16,9,Silverstone Circuit,Alain Prost,McLaren,2,Ayrton Senna,7.58,26,14
+364,1989,9,German Grand Prix,1989-07-30,10,Hockenheimring,Ayrton Senna,McLaren,1,Ayrton Senna,5.17,26,14
+365,1989,10,Hungarian Grand Prix,1989-08-13,11,Hungaroring,Nigel Mansell,Ferrari,12,Riccardo Patrese,5.46,26,13
+366,1989,11,Belgian Grand Prix,1989-08-27,13,Circuit de Spa-Francorchamps,Ayrton Senna,McLaren,1,Ayrton Senna,4.69,26,10
+367,1989,12,Italian Grand Prix,1989-09-10,14,Autodromo Nazionale di Monza,Alain Prost,McLaren,4,Ayrton Senna,6.91,26,15
+368,1989,13,Portuguese Grand Prix,1989-09-24,27,Autódromo do Estoril,Gerhard Berger,Ferrari,2,Ayrton Senna,6.5,26,12
+369,1989,14,Spanish Grand Prix,1989-10-01,26,Circuito de Jerez,Ayrton Senna,McLaren,1,Ayrton Senna,2.6,26,16
+370,1989,15,Japanese Grand Prix,1989-10-22,22,Suzuka Circuit,Alessandro Nannini,Benetton,6,Ayrton Senna,8.7,26,16
+371,1989,16,Australian Grand Prix,1989-11-05,29,Adelaide Street Circuit,Thierry Boutsen,Williams,5,Ayrton Senna,7.12,26,18
+321,1990,1,United States Grand Prix,1990-03-11,33,Phoenix street circuit,Ayrton Senna,McLaren,5,Gerhard Berger,5.93,26,12
+322,1990,2,Brazilian Grand Prix,1990-03-25,18,Autódromo José Carlos Pace,Alain Prost,Ferrari,6,Ayrton Senna,4.0,26,12
+323,1990,3,San Marino Grand Prix,1990-05-13,21,Autodromo Enzo e Dino Ferrari,Riccardo Patrese,Williams,3,Ayrton Senna,5.0,26,13
+324,1990,4,Monaco Grand Prix,1990-05-27,6,Circuit de Monaco,Ayrton Senna,McLaren,1,Ayrton Senna,7.57,26,19
+325,1990,5,Canadian Grand Prix,1990-06-10,7,Circuit Gilles Villeneuve,Ayrton Senna,McLaren,1,Ayrton Senna,5.77,26,13
+326,1990,6,Mexican Grand Prix,1990-06-24,32,Autódromo Hermanos Rodríguez,Alain Prost,Ferrari,13,Gerhard Berger,4.45,26,6
+327,1990,7,French Grand Prix,1990-07-08,34,Circuit Paul Ricard,Alain Prost,Ferrari,4,Nigel Mansell,5.89,26,8
+328,1990,8,British Grand Prix,1990-07-15,9,Silverstone Circuit,Alain Prost,Ferrari,5,Nigel Mansell,6.71,26,12
+329,1990,9,German Grand Prix,1990-07-29,10,Hockenheimring,Ayrton Senna,McLaren,1,Ayrton Senna,4.0,26,15
+330,1990,10,Hungarian Grand Prix,1990-08-12,11,Hungaroring,Thierry Boutsen,Williams,1,Thierry Boutsen,8.06,26,9
+331,1990,11,Belgian Grand Prix,1990-08-26,13,Circuit de Spa-Francorchamps,Ayrton Senna,McLaren,1,Ayrton Senna,5.0,26,9
+332,1990,12,Italian Grand Prix,1990-09-09,14,Autodromo Nazionale di Monza,Ayrton Senna,McLaren,1,Ayrton Senna,5.46,26,13
+333,1990,13,Portuguese Grand Prix,1990-09-23,27,Autódromo do Estoril,Nigel Mansell,Ferrari,1,Nigel Mansell,3.07,25,10
+334,1990,14,Spanish Grand Prix,1990-09-30,26,Circuito de Jerez,Alain Prost,Ferrari,2,Ayrton Senna,6.7,25,15
+335,1990,15,Japanese Grand Prix,1990-10-21,22,Suzuka Circuit,Nelson Piquet,Benetton,6,Ayrton Senna,6.9,26,16
+336,1990,16,Australian Grand Prix,1990-11-04,29,Adelaide Street Circuit,Nelson Piquet,Benetton,7,Ayrton Senna,3.31,26,13
+305,1991,1,United States Grand Prix,1991-03-10,33,Phoenix street circuit,Ayrton Senna,McLaren,1,Ayrton Senna,5.85,26,13
+306,1991,2,Brazilian Grand Prix,1991-03-24,18,Autódromo José Carlos Pace,Ayrton Senna,McLaren,1,Ayrton Senna,5.0,26,13
+307,1991,3,San Marino Grand Prix,1991-04-28,21,Autodromo Enzo e Dino Ferrari,Ayrton Senna,McLaren,1,Ayrton Senna,9.54,26,13
+308,1991,4,Monaco Grand Prix,1991-05-12,6,Circuit de Monaco,Ayrton Senna,McLaren,1,Ayrton Senna,6.42,26,14
+309,1991,5,Canadian Grand Prix,1991-06-02,7,Circuit Gilles Villeneuve,Nelson Piquet,Benetton,8,Riccardo Patrese,6.8,26,16
+310,1991,6,Mexican Grand Prix,1991-06-16,32,Autódromo Hermanos Rodríguez,Riccardo Patrese,Williams,1,Riccardo Patrese,5.92,26,14
+311,1991,7,French Grand Prix,1991-07-07,8,Circuit de Nevers Magny-Cours,Nigel Mansell,Williams,4,Riccardo Patrese,3.25,26,14
+312,1991,8,British Grand Prix,1991-07-14,9,Silverstone Circuit,Nigel Mansell,Williams,1,Nigel Mansell,6.14,26,12
+313,1991,9,German Grand Prix,1991-07-28,10,Hockenheimring,Nigel Mansell,Williams,1,Nigel Mansell,3.77,26,13
+314,1991,10,Hungarian Grand Prix,1991-08-11,11,Hungaroring,Ayrton Senna,McLaren,1,Ayrton Senna,5.0,26,9
+315,1991,11,Belgian Grand Prix,1991-08-25,13,Circuit de Spa-Francorchamps,Ayrton Senna,McLaren,1,Ayrton Senna,7.0,26,13
+316,1991,12,Italian Grand Prix,1991-09-08,14,Autodromo Nazionale di Monza,Nigel Mansell,Williams,2,Ayrton Senna,4.56,26,10
+317,1991,13,Portuguese Grand Prix,1991-09-22,27,Autódromo do Estoril,Riccardo Patrese,Williams,1,Riccardo Patrese,5.35,26,9
+318,1991,14,Spanish Grand Prix,1991-09-29,4,Circuit de Barcelona-Catalunya,Nigel Mansell,Williams,2,Gerhard Berger,3.82,26,9
+319,1991,15,Japanese Grand Prix,1991-10-20,22,Suzuka Circuit,Gerhard Berger,McLaren,1,Gerhard Berger,6.73,26,15
+320,1991,16,Australian Grand Prix,1991-11-03,29,Adelaide Street Circuit,Ayrton Senna,McLaren,1,Ayrton Senna,3.15,26,6
+289,1992,1,South African Grand Prix,1992-03-01,30,Kyalami,Nigel Mansell,Williams,1,Nigel Mansell,5.85,26,13
+290,1992,2,Mexican Grand Prix,1992-03-22,32,Autódromo Hermanos Rodríguez,Nigel Mansell,Williams,1,Nigel Mansell,6.15,26,13
+291,1992,3,Brazilian Grand Prix,1992-04-05,18,Autódromo José Carlos Pace,Nigel Mansell,Williams,1,Nigel Mansell,7.2,26,16
+292,1992,4,Spanish Grand Prix,1992-05-03,4,Circuit de Barcelona-Catalunya,Nigel Mansell,Williams,1,Nigel Mansell,6.0,26,14
+293,1992,5,San Marino Grand Prix,1992-05-17,21,Autodromo Enzo e Dino Ferrari,Nigel Mansell,Williams,1,Nigel Mansell,4.07,26,12
+294,1992,6,Monaco Grand Prix,1992-05-31,6,Circuit de Monaco,Ayrton Senna,McLaren,3,Nigel Mansell,6.0,26,14
+295,1992,7,Canadian Grand Prix,1992-06-14,7,Circuit Gilles Villeneuve,Gerhard Berger,McLaren,4,Ayrton Senna,8.5,26,12
+296,1992,8,French Grand Prix,1992-07-05,8,Circuit de Nevers Magny-Cours,Nigel Mansell,Williams,1,Nigel Mansell,6.45,26,15
+297,1992,9,British Grand Prix,1992-07-12,9,Silverstone Circuit,Nigel Mansell,Williams,1,Nigel Mansell,3.94,26,9
+298,1992,10,German Grand Prix,1992-07-26,10,Hockenheimring,Nigel Mansell,Williams,1,Nigel Mansell,5.69,26,10
+299,1992,11,Hungarian Grand Prix,1992-08-16,11,Hungaroring,Ayrton Senna,McLaren,3,Riccardo Patrese,5.91,26,15
+300,1992,12,Belgian Grand Prix,1992-08-30,13,Circuit de Spa-Francorchamps,Michael Schumacher,Benetton,3,Nigel Mansell,5.44,26,8
+301,1992,13,Italian Grand Prix,1992-09-13,14,Autodromo Nazionale di Monza,Ayrton Senna,McLaren,2,Nigel Mansell,6.82,26,15
+302,1992,14,Portuguese Grand Prix,1992-09-27,27,Autódromo do Estoril,Nigel Mansell,Williams,1,Nigel Mansell,4.57,26,12
+303,1992,15,Japanese Grand Prix,1992-10-25,22,Suzuka Circuit,Riccardo Patrese,Williams,2,Nigel Mansell,7.07,26,11
+304,1992,16,Australian Grand Prix,1992-11-08,29,Adelaide Street Circuit,Gerhard Berger,McLaren,4,Nigel Mansell,6.77,26,13
+273,1993,1,South African Grand Prix,1993-03-14,30,Kyalami,Alain Prost,Williams,1,Alain Prost,5.57,26,19
+274,1993,2,Brazilian Grand Prix,1993-03-28,18,Autódromo José Carlos Pace,Ayrton Senna,McLaren,3,Alain Prost,5.75,26,14
+275,1993,3,European Grand Prix,1993-04-11,31,Donington Park,Ayrton Senna,McLaren,4,Alain Prost,6.18,25,14
+276,1993,4,San Marino Grand Prix,1993-04-25,21,Autodromo Enzo e Dino Ferrari,Alain Prost,Williams,1,Alain Prost,9.0,25,16
+277,1993,5,Spanish Grand Prix,1993-05-09,4,Circuit de Barcelona-Catalunya,Alain Prost,Williams,1,Alain Prost,4.29,25,11
+278,1993,6,Monaco Grand Prix,1993-05-23,6,Circuit de Monaco,Ayrton Senna,McLaren,3,Alain Prost,6.21,25,11
+279,1993,7,Canadian Grand Prix,1993-06-13,7,Circuit Gilles Villeneuve,Alain Prost,Williams,1,Alain Prost,4.94,25,7
+280,1993,8,French Grand Prix,1993-07-04,8,Circuit de Nevers Magny-Cours,Alain Prost,Williams,2,Damon Hill,4.19,25,9
+281,1993,9,British Grand Prix,1993-07-11,9,Silverstone Circuit,Alain Prost,Williams,1,Alain Prost,4.57,25,11
+282,1993,10,German Grand Prix,1993-07-25,10,Hockenheimring,Alain Prost,Williams,1,Alain Prost,5.24,26,9
+283,1993,11,Hungarian Grand Prix,1993-08-15,11,Hungaroring,Damon Hill,Williams,2,Alain Prost,8.08,26,14
+284,1993,12,Belgian Grand Prix,1993-08-29,13,Circuit de Spa-Francorchamps,Damon Hill,Williams,2,Alain Prost,4.53,26,11
+285,1993,13,Italian Grand Prix,1993-09-12,14,Autodromo Nazionale di Monza,Damon Hill,Williams,2,Alain Prost,8.93,26,12
+286,1993,14,Portuguese Grand Prix,1993-09-26,27,Autódromo do Estoril,Michael Schumacher,Benetton,6,Damon Hill,6.69,26,10
+287,1993,15,Japanese Grand Prix,1993-10-24,22,Suzuka Circuit,Ayrton Senna,McLaren,2,Alain Prost,5.5,24,10
+288,1993,16,Australian Grand Prix,1993-11-07,29,Adelaide Street Circuit,Ayrton Senna,McLaren,1,Ayrton Senna,3.27,24,9
+257,1994,1,Brazilian Grand Prix,1994-03-27,18,Autódromo José Carlos Pace,Michael Schumacher,Benetton,2,Ayrton Senna,6.67,28,16
+258,1994,2,Pacific Grand Prix,1994-04-17,28,Okayama International Circuit,Michael Schumacher,Benetton,2,Ayrton Senna,8.91,26,15
+259,1994,3,San Marino Grand Prix,1994-05-01,21,Autodromo Enzo e Dino Ferrari,Michael Schumacher,Benetton,2,Ayrton Senna,4.31,25,12
+260,1994,4,Monaco Grand Prix,1994-05-15,6,Circuit de Monaco,Michael Schumacher,Benetton,1,Michael Schumacher,5.82,24,13
+261,1994,5,Spanish Grand Prix,1994-05-29,4,Circuit de Barcelona-Catalunya,Damon Hill,Williams,2,Michael Schumacher,7.91,26,15
+262,1994,6,Canadian Grand Prix,1994-06-12,7,Circuit Gilles Villeneuve,Michael Schumacher,Benetton,1,Michael Schumacher,5.4,26,11
+263,1994,7,French Grand Prix,1994-07-03,8,Circuit de Nevers Magny-Cours,Michael Schumacher,Benetton,3,Damon Hill,7.45,26,15
+264,1994,8,British Grand Prix,1994-07-10,9,Silverstone Circuit,Damon Hill,Williams,1,Damon Hill,5.38,26,10
+265,1994,9,German Grand Prix,1994-07-31,10,Hockenheimring,Gerhard Berger,Ferrari,1,Gerhard Berger,10.38,26,18
+266,1994,10,Hungarian Grand Prix,1994-08-14,11,Hungaroring,Michael Schumacher,Benetton,1,Michael Schumacher,7.21,26,12
+267,1994,11,Belgian Grand Prix,1994-08-28,13,Circuit de Spa-Francorchamps,Damon Hill,Williams,3,Rubens Barrichello,6.69,26,13
+268,1994,12,Italian Grand Prix,1994-09-11,14,Autodromo Nazionale di Monza,Damon Hill,Williams,3,Jean Alesi,6.5,26,16
+269,1994,13,Portuguese Grand Prix,1994-09-25,27,Autódromo do Estoril,Damon Hill,Williams,2,Gerhard Berger,5.62,26,10
+270,1994,14,European Grand Prix,1994-10-16,26,Circuito de Jerez,Michael Schumacher,Benetton,1,Michael Schumacher,3.53,26,7
+271,1994,15,Japanese Grand Prix,1994-11-06,22,Suzuka Circuit,Damon Hill,Williams,2,Michael Schumacher,5.62,26,13
+272,1994,16,Australian Grand Prix,1994-11-13,29,Adelaide Street Circuit,Nigel Mansell,Williams,1,Nigel Mansell,6.0,26,14
+240,1995,1,Brazilian Grand Prix,1995-03-26,18,Autódromo José Carlos Pace,Michael Schumacher,Benetton,2,Damon Hill,5.1,26,16
+241,1995,2,Argentine Grand Prix,1995-04-09,25,Autódromo Juan y Oscar Gálvez,Damon Hill,Williams,2,David Coulthard,5.22,26,17
+242,1995,3,San Marino Grand Prix,1995-04-30,21,Autodromo Enzo e Dino Ferrari,Damon Hill,Williams,4,Michael Schumacher,3.0,26,12
+243,1995,4,Spanish Grand Prix,1995-05-14,4,Circuit de Barcelona-Catalunya,Michael Schumacher,Benetton,1,Michael Schumacher,3.47,26,11
+244,1995,5,Monaco Grand Prix,1995-05-28,6,Circuit de Monaco,Michael Schumacher,Benetton,2,Damon Hill,5.7,26,16
+245,1995,6,Canadian Grand Prix,1995-06-11,7,Circuit Gilles Villeneuve,Jean Alesi,Ferrari,5,Michael Schumacher,7.0,24,13
+246,1995,7,French Grand Prix,1995-07-02,8,Circuit de Nevers Magny-Cours,Michael Schumacher,Benetton,2,Damon Hill,2.38,24,8
+247,1995,8,British Grand Prix,1995-07-16,9,Silverstone Circuit,Johnny Herbert,Benetton,5,Damon Hill,6.42,24,12
+248,1995,9,German Grand Prix,1995-07-30,10,Hockenheimring,Michael Schumacher,Benetton,2,Damon Hill,6.33,24,15
+249,1995,10,Hungarian Grand Prix,1995-08-13,11,Hungaroring,Damon Hill,Williams,1,Damon Hill,5.0,24,12
+250,1995,11,Belgian Grand Prix,1995-08-27,13,Circuit de Spa-Francorchamps,Michael Schumacher,Benetton,16,Gerhard Berger,6.07,24,10
+251,1995,12,Italian Grand Prix,1995-09-10,14,Autodromo Nazionale di Monza,Johnny Herbert,Benetton,8,David Coulthard,8.4,24,14
+252,1995,13,Portuguese Grand Prix,1995-09-24,27,Autódromo do Estoril,David Coulthard,Williams,1,David Coulthard,2.18,24,7
+253,1995,14,European Grand Prix,1995-10-01,20,Nürburgring,Michael Schumacher,Benetton,3,David Coulthard,4.73,24,9
+254,1995,15,Pacific Grand Prix,1995-10-22,28,Okayama International Circuit,Michael Schumacher,Benetton,3,David Coulthard,2.24,24,7
+255,1995,16,Japanese Grand Prix,1995-10-29,22,Suzuka Circuit,Michael Schumacher,Benetton,1,Michael Schumacher,5.17,23,11
+256,1995,17,Australian Grand Prix,1995-11-12,29,Adelaide Street Circuit,Damon Hill,Williams,1,Damon Hill,9.38,24,16
+224,1996,1,Australian Grand Prix,1996-03-10,1,Albert Park Grand Prix Circuit,Damon Hill,Williams,2,Jacques Villeneuve,3.36,22,11
+225,1996,2,Brazilian Grand Prix,1996-03-31,18,Autódromo José Carlos Pace,Damon Hill,Williams,1,Damon Hill,5.67,22,10
+226,1996,3,Argentine Grand Prix,1996-04-07,25,Autódromo Juan y Oscar Gálvez,Damon Hill,Williams,1,Damon Hill,3.6,22,12
+227,1996,4,European Grand Prix,1996-04-28,20,Nürburgring,Jacques Villeneuve,Williams,2,Damon Hill,3.69,22,9
+228,1996,5,San Marino Grand Prix,1996-05-05,21,Autodromo Enzo e Dino Ferrari,Damon Hill,Williams,2,Michael Schumacher,4.91,22,11
+229,1996,6,Monaco Grand Prix,1996-05-19,6,Circuit de Monaco,Olivier Panis,Ligier,14,Michael Schumacher,5.57,22,15
+230,1996,7,Spanish Grand Prix,1996-06-02,4,Circuit de Barcelona-Catalunya,Michael Schumacher,Ferrari,3,Damon Hill,4.67,22,16
+231,1996,8,Canadian Grand Prix,1996-06-16,7,Circuit Gilles Villeneuve,Damon Hill,Williams,1,Damon Hill,3.38,22,14
+232,1996,9,French Grand Prix,1996-06-30,8,Circuit de Nevers Magny-Cours,Damon Hill,Williams,2,Michael Schumacher,2.17,22,10
+233,1996,10,British Grand Prix,1996-07-14,9,Silverstone Circuit,Jacques Villeneuve,Williams,2,Damon Hill,3.73,22,11
+234,1996,11,German Grand Prix,1996-07-28,10,Hockenheimring,Damon Hill,Williams,1,Damon Hill,4.08,19,6
+235,1996,12,Hungarian Grand Prix,1996-08-11,11,Hungaroring,Jacques Villeneuve,Williams,3,Michael Schumacher,5.5,20,10
+236,1996,13,Belgian Grand Prix,1996-08-25,13,Circuit de Spa-Francorchamps,Michael Schumacher,Ferrari,3,Jacques Villeneuve,4.6,19,9
+237,1996,14,Italian Grand Prix,1996-09-08,14,Autodromo Nazionale di Monza,Michael Schumacher,Ferrari,3,Damon Hill,4.6,20,10
+238,1996,15,Portuguese Grand Prix,1996-09-22,27,Autódromo do Estoril,Jacques Villeneuve,Williams,2,Damon Hill,2.5,20,4
+239,1996,16,Japanese Grand Prix,1996-10-13,22,Suzuka Circuit,Damon Hill,Williams,2,Jacques Villeneuve,2.92,20,7
+207,1997,1,Australian Grand Prix,1997-03-09,1,Albert Park Grand Prix Circuit,David Coulthard,McLaren,4,Jacques Villeneuve,5.9,24,14
+208,1997,2,Brazilian Grand Prix,1997-03-30,18,Autódromo José Carlos Pace,Jacques Villeneuve,Williams,1,Jacques Villeneuve,3.06,22,4
+209,1997,3,Argentine Grand Prix,1997-04-13,25,Autódromo Juan y Oscar Gálvez,Jacques Villeneuve,Williams,1,Jacques Villeneuve,5.9,22,12
+210,1997,4,San Marino Grand Prix,1997-04-27,21,Autodromo Enzo e Dino Ferrari,Heinz-Harald Frentzen,Williams,2,Jacques Villeneuve,5.64,22,11
+211,1997,5,Monaco Grand Prix,1997-05-11,6,Circuit de Monaco,Michael Schumacher,Ferrari,2,Heinz-Harald Frentzen,8.4,22,12
+212,1997,6,Spanish Grand Prix,1997-05-25,4,Circuit de Barcelona-Catalunya,Jacques Villeneuve,Williams,1,Jacques Villeneuve,3.8,22,7
+213,1997,7,Canadian Grand Prix,1997-06-15,7,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,1,Michael Schumacher,5.0,22,11
+214,1997,8,French Grand Prix,1997-06-29,8,Circuit de Nevers Magny-Cours,Michael Schumacher,Ferrari,1,Michael Schumacher,3.08,22,10
+215,1997,9,British Grand Prix,1997-07-13,9,Silverstone Circuit,Jacques Villeneuve,Williams,1,Jacques Villeneuve,4.55,22,11
+216,1997,10,German Grand Prix,1997-07-27,10,Hockenheimring,Gerhard Berger,Benetton,1,Gerhard Berger,4.91,22,11
+217,1997,11,Hungarian Grand Prix,1997-08-10,11,Hungaroring,Jacques Villeneuve,Williams,2,Michael Schumacher,5.46,22,9
+218,1997,12,Belgian Grand Prix,1997-08-24,13,Circuit de Spa-Francorchamps,Michael Schumacher,Ferrari,3,Jacques Villeneuve,4.73,22,7
+219,1997,13,Italian Grand Prix,1997-09-07,14,Autodromo Nazionale di Monza,David Coulthard,McLaren,6,Jean Alesi,3.14,22,8
+220,1997,14,Austrian Grand Prix,1997-09-21,70,Red Bull Ring,Jacques Villeneuve,Williams,1,Jacques Villeneuve,5.21,21,7
+221,1997,15,Luxembourg Grand Prix,1997-09-28,20,Nürburgring,Jacques Villeneuve,Williams,2,Mika Häkkinen,6.1,22,12
+222,1997,16,Japanese Grand Prix,1997-10-12,22,Suzuka Circuit,Michael Schumacher,Ferrari,2,Jacques Villeneuve,2.85,21,8
+223,1997,17,European Grand Prix,1997-10-26,26,Circuito de Jerez,Mika Häkkinen,McLaren,5,Jacques Villeneuve,4.06,22,5
+191,1998,1,Australian Grand Prix,1998-03-08,1,Albert Park Grand Prix Circuit,Mika Häkkinen,McLaren,1,Mika Häkkinen,3.0,22,13
+192,1998,2,Brazilian Grand Prix,1998-03-29,18,Autódromo José Carlos Pace,Mika Häkkinen,McLaren,1,Mika Häkkinen,2.27,22,11
+193,1998,3,Argentine Grand Prix,1998-04-12,25,Autódromo Juan y Oscar Gálvez,Michael Schumacher,Ferrari,2,David Coulthard,3.2,22,7
+194,1998,4,San Marino Grand Prix,1998-04-26,21,Autodromo Enzo e Dino Ferrari,David Coulthard,McLaren,1,David Coulthard,3.27,22,11
+195,1998,5,Spanish Grand Prix,1998-05-10,4,Circuit de Barcelona-Catalunya,Mika Häkkinen,McLaren,1,Mika Häkkinen,3.31,21,5
+196,1998,6,Monaco Grand Prix,1998-05-24,6,Circuit de Monaco,Mika Häkkinen,McLaren,1,Mika Häkkinen,4.83,21,9
+197,1998,7,Canadian Grand Prix,1998-06-07,7,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,3,David Coulthard,7.7,22,12
+198,1998,8,French Grand Prix,1998-06-28,8,Circuit de Nevers Magny-Cours,Michael Schumacher,Ferrari,2,Mika Häkkinen,3.82,22,5
+199,1998,9,British Grand Prix,1998-07-12,9,Silverstone Circuit,Michael Schumacher,Ferrari,2,Mika Häkkinen,6.0,22,13
+200,1998,10,Austrian Grand Prix,1998-07-26,70,Red Bull Ring,Mika Häkkinen,McLaren,3,Giancarlo Fisichella,6.67,22,10
+201,1998,11,German Grand Prix,1998-08-02,10,Hockenheimring,Mika Häkkinen,McLaren,1,Mika Häkkinen,1.81,21,5
+202,1998,12,Hungarian Grand Prix,1998-08-16,11,Hungaroring,Michael Schumacher,Ferrari,3,Mika Häkkinen,2.87,21,6
+203,1998,13,Belgian Grand Prix,1998-08-30,13,Circuit de Spa-Francorchamps,Damon Hill,Jordan,3,Mika Häkkinen,7.0,22,14
+204,1998,14,Italian Grand Prix,1998-09-13,14,Autodromo Nazionale di Monza,Michael Schumacher,Ferrari,1,Michael Schumacher,4.54,22,9
+205,1998,15,Luxembourg Grand Prix,1998-09-27,20,Nürburgring,Mika Häkkinen,McLaren,3,Michael Schumacher,2.12,22,6
+206,1998,16,Japanese Grand Prix,1998-11-01,22,Suzuka Circuit,Mika Häkkinen,McLaren,2,Michael Schumacher,1.58,21,9
+175,1999,1,Australian Grand Prix,1999-03-07,1,Albert Park Grand Prix Circuit,Eddie Irvine,Ferrari,6,Mika Häkkinen,5.5,22,14
+176,1999,2,Brazilian Grand Prix,1999-04-11,18,Autódromo José Carlos Pace,Mika Häkkinen,McLaren,1,Mika Häkkinen,5.0,21,12
+177,1999,3,San Marino Grand Prix,1999-05-02,21,Autodromo Enzo e Dino Ferrari,Michael Schumacher,Ferrari,3,Mika Häkkinen,6.18,22,11
+178,1999,4,Monaco Grand Prix,1999-05-16,6,Circuit de Monaco,Michael Schumacher,Ferrari,2,Mika Häkkinen,2.44,22,13
+179,1999,5,Spanish Grand Prix,1999-05-30,4,Circuit de Barcelona-Catalunya,Mika Häkkinen,McLaren,1,Mika Häkkinen,4.33,22,10
+180,1999,6,Canadian Grand Prix,1999-06-13,7,Circuit Gilles Villeneuve,Mika Häkkinen,McLaren,2,Michael Schumacher,6.45,22,11
+181,1999,7,French Grand Prix,1999-06-27,8,Circuit de Nevers Magny-Cours,Heinz-Harald Frentzen,Jordan,5,Rubens Barrichello,6.27,22,11
+182,1999,8,British Grand Prix,1999-07-11,9,Silverstone Circuit,David Coulthard,McLaren,3,Mika Häkkinen,3.75,22,6
+183,1999,9,Austrian Grand Prix,1999-07-25,70,Red Bull Ring,Eddie Irvine,Ferrari,3,Mika Häkkinen,4.2,22,7
+184,1999,10,German Grand Prix,1999-08-01,10,Hockenheimring,Eddie Irvine,Ferrari,5,Mika Häkkinen,5.18,22,11
+185,1999,11,Hungarian Grand Prix,1999-08-15,11,Hungaroring,Mika Häkkinen,McLaren,1,Mika Häkkinen,3.12,22,5
+186,1999,12,Belgian Grand Prix,1999-08-29,13,Circuit de Spa-Francorchamps,David Coulthard,McLaren,2,Mika Häkkinen,2.12,22,6
+187,1999,13,Italian Grand Prix,1999-09-12,14,Autodromo Nazionale di Monza,Heinz-Harald Frentzen,Jordan,2,Mika Häkkinen,2.36,22,11
+188,1999,14,European Grand Prix,1999-09-26,20,Nürburgring,Johnny Herbert,Stewart,14,Heinz-Harald Frentzen,6.6,22,12
+189,1999,15,Malaysian Grand Prix,1999-10-17,2,Sepang International Circuit,Eddie Irvine,Ferrari,2,Michael Schumacher,3.45,22,11
+190,1999,16,Japanese Grand Prix,1999-10-31,22,Suzuka Circuit,Mika Häkkinen,McLaren,2,Michael Schumacher,3.21,22,8
+158,2000,1,Australian Grand Prix,2000-03-12,1,Albert Park Grand Prix Circuit,Michael Schumacher,Ferrari,3,Mika Häkkinen,5.89,22,13
+159,2000,2,Brazilian Grand Prix,2000-03-26,18,Autódromo José Carlos Pace,Michael Schumacher,Ferrari,3,Mika Häkkinen,5.2,20,10
+160,2000,3,San Marino Grand Prix,2000-04-09,21,Autodromo Enzo e Dino Ferrari,Michael Schumacher,Ferrari,2,Mika Häkkinen,3.27,22,7
+161,2000,4,British Grand Prix,2000-04-23,9,Silverstone Circuit,David Coulthard,McLaren,4,Rubens Barrichello,5.24,22,5
+162,2000,5,Spanish Grand Prix,2000-05-07,4,Circuit de Barcelona-Catalunya,Mika Häkkinen,McLaren,2,Michael Schumacher,3.82,22,5
+163,2000,6,European Grand Prix,2000-05-21,20,Nürburgring,Michael Schumacher,Ferrari,2,David Coulthard,4.08,21,9
+164,2000,7,Monaco Grand Prix,2000-06-04,6,Circuit de Monaco,David Coulthard,McLaren,3,Michael Schumacher,5.4,22,12
+165,2000,8,Canadian Grand Prix,2000-06-18,7,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,1,Michael Schumacher,4.44,22,6
+166,2000,9,French Grand Prix,2000-07-02,8,Circuit de Nevers Magny-Cours,David Coulthard,McLaren,2,Michael Schumacher,2.93,22,7
+167,2000,10,Austrian Grand Prix,2000-07-16,70,Red Bull Ring,Mika Häkkinen,McLaren,1,Mika Häkkinen,5.5,22,10
+168,2000,11,German Grand Prix,2000-07-30,10,Hockenheimring,Rubens Barrichello,Ferrari,18,David Coulthard,5.5,22,10
+169,2000,12,Hungarian Grand Prix,2000-08-13,11,Hungaroring,Mika Häkkinen,McLaren,3,Michael Schumacher,2.31,22,6
+170,2000,13,Belgian Grand Prix,2000-08-27,13,Circuit de Spa-Francorchamps,Mika Häkkinen,McLaren,1,Mika Häkkinen,2.94,22,5
+171,2000,14,Italian Grand Prix,2000-09-10,14,Autodromo Nazionale di Monza,Michael Schumacher,Ferrari,1,Michael Schumacher,6.67,22,10
+172,2000,15,United States Grand Prix,2000-09-24,19,Indianapolis Motor Speedway,Michael Schumacher,Ferrari,1,Michael Schumacher,4.67,22,10
+173,2000,16,Japanese Grand Prix,2000-10-08,22,Suzuka Circuit,Michael Schumacher,Ferrari,1,Michael Schumacher,3.07,22,7
+174,2000,17,Malaysian Grand Prix,2000-10-22,2,Sepang International Circuit,Michael Schumacher,Ferrari,1,Michael Schumacher,3.46,22,9
+141,2001,1,Australian Grand Prix,2001-03-04,1,Albert Park Grand Prix Circuit,Michael Schumacher,Ferrari,1,Michael Schumacher,4.31,22,9
+142,2001,2,Malaysian Grand Prix,2001-03-18,2,Sepang International Circuit,Michael Schumacher,Ferrari,1,Michael Schumacher,4.57,22,8
+143,2001,3,Brazilian Grand Prix,2001-04-01,18,Autódromo José Carlos Pace,David Coulthard,McLaren,5,Michael Schumacher,6.36,22,11
+144,2001,4,San Marino Grand Prix,2001-04-15,21,Autodromo Enzo e Dino Ferrari,Ralf Schumacher,Williams,3,David Coulthard,3.33,22,10
+145,2001,5,Spanish Grand Prix,2001-04-29,4,Circuit de Barcelona-Catalunya,Michael Schumacher,Ferrari,1,Michael Schumacher,4.31,22,6
+146,2001,6,Austrian Grand Prix,2001-05-13,70,Red Bull Ring,David Coulthard,McLaren,7,Michael Schumacher,5.18,22,11
+147,2001,7,Monaco Grand Prix,2001-05-27,6,Circuit de Monaco,Michael Schumacher,Ferrari,2,David Coulthard,5.7,22,12
+148,2001,8,Canadian Grand Prix,2001-06-10,7,Circuit Gilles Villeneuve,Ralf Schumacher,Williams,2,Michael Schumacher,6.09,22,11
+149,2001,9,European Grand Prix,2001-06-24,20,Nürburgring,Michael Schumacher,Ferrari,1,Michael Schumacher,3.07,22,7
+150,2001,10,French Grand Prix,2001-07-01,8,Circuit de Nevers Magny-Cours,Michael Schumacher,Ferrari,2,Ralf Schumacher,3.18,22,5
+151,2001,11,British Grand Prix,2001-07-15,9,Silverstone Circuit,Mika Häkkinen,McLaren,2,Michael Schumacher,3.56,21,5
+152,2001,12,German Grand Prix,2001-07-29,10,Hockenheimring,Ralf Schumacher,Williams,2,Juan Pablo Montoya,8.7,22,12
+153,2001,13,Hungarian Grand Prix,2001-08-19,11,Hungaroring,Michael Schumacher,Ferrari,1,Michael Schumacher,1.67,22,10
+154,2001,14,Belgian Grand Prix,2001-09-02,13,Circuit de Spa-Francorchamps,Michael Schumacher,Ferrari,3,Juan Pablo Montoya,4.85,22,9
+155,2001,15,Italian Grand Prix,2001-09-16,14,Autodromo Nazionale di Monza,Juan Pablo Montoya,Williams,1,Juan Pablo Montoya,4.38,22,9
+156,2001,16,United States Grand Prix,2001-09-30,19,Indianapolis Motor Speedway,Mika Häkkinen,McLaren,4,Michael Schumacher,4.13,22,7
+157,2001,17,Japanese Grand Prix,2001-10-14,22,Suzuka Circuit,Michael Schumacher,Ferrari,1,Michael Schumacher,3.47,22,5
+124,2002,1,Australian Grand Prix,2002-03-03,1,Albert Park Grand Prix Circuit,Michael Schumacher,Ferrari,2,Rubens Barrichello,8.62,22,14
+125,2002,2,Malaysian Grand Prix,2002-03-17,2,Sepang International Circuit,Ralf Schumacher,Williams,4,Michael Schumacher,4.23,22,9
+126,2002,3,Brazilian Grand Prix,2002-03-31,18,Autódromo José Carlos Pace,Michael Schumacher,Ferrari,2,Juan Pablo Montoya,4.85,22,9
+127,2002,4,San Marino Grand Prix,2002-04-14,21,Autodromo Enzo e Dino Ferrari,Michael Schumacher,Ferrari,1,Michael Schumacher,2.0,21,10
+128,2002,5,Spanish Grand Prix,2002-04-28,4,Circuit de Barcelona-Catalunya,Michael Schumacher,Ferrari,1,Michael Schumacher,5.17,22,10
+129,2002,6,Austrian Grand Prix,2002-05-12,70,Red Bull Ring,Michael Schumacher,Ferrari,3,Rubens Barrichello,3.92,22,10
+130,2002,7,Monaco Grand Prix,2002-05-26,6,Circuit de Monaco,David Coulthard,McLaren,2,Juan Pablo Montoya,5.17,22,10
+131,2002,8,Canadian Grand Prix,2002-06-09,7,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,2,Juan Pablo Montoya,3.87,22,7
+132,2002,9,European Grand Prix,2002-06-23,20,Nürburgring,Rubens Barrichello,Ferrari,4,Juan Pablo Montoya,3.5,22,6
+133,2002,10,British Grand Prix,2002-07-07,9,Silverstone Circuit,Michael Schumacher,Ferrari,3,Juan Pablo Montoya,4.25,21,9
+134,2002,11,French Grand Prix,2002-07-21,8,Circuit de Nevers Magny-Cours,Michael Schumacher,Ferrari,2,Juan Pablo Montoya,4.0,19,8
+135,2002,12,German Grand Prix,2002-07-28,10,Hockenheimring,Michael Schumacher,Ferrari,1,Michael Schumacher,3.67,21,12
+136,2002,13,Hungarian Grand Prix,2002-08-18,11,Hungaroring,Rubens Barrichello,Ferrari,1,Rubens Barrichello,2.38,20,4
+137,2002,14,Belgian Grand Prix,2002-09-01,13,Circuit de Spa-Francorchamps,Michael Schumacher,Ferrari,1,Michael Schumacher,2.83,20,8
+138,2002,15,Italian Grand Prix,2002-09-15,14,Autodromo Nazionale di Monza,Rubens Barrichello,Ferrari,4,Juan Pablo Montoya,4.38,20,7
+139,2002,16,United States Grand Prix,2002-09-29,19,Indianapolis Motor Speedway,Rubens Barrichello,Ferrari,2,Michael Schumacher,2.56,20,4
+140,2002,17,Japanese Grand Prix,2002-10-13,22,Suzuka Circuit,Michael Schumacher,Ferrari,1,Michael Schumacher,3.55,20,9
+108,2003,1,Australian Grand Prix,2003-03-09,1,Albert Park Grand Prix Circuit,David Coulthard,McLaren,11,Michael Schumacher,4.82,20,9
+109,2003,2,Malaysian Grand Prix,2003-03-23,2,Sepang International Circuit,Kimi Räikkönen,McLaren,7,Fernando Alonso,4.38,20,7
+110,2003,3,Brazilian Grand Prix,2003-04-06,18,Autódromo José Carlos Pace,Giancarlo Fisichella,Jordan,8,Rubens Barrichello,5.2,20,10
+111,2003,4,San Marino Grand Prix,2003-04-20,21,Autodromo Enzo e Dino Ferrari,Michael Schumacher,Ferrari,1,Michael Schumacher,2.07,20,5
+112,2003,5,Spanish Grand Prix,2003-05-04,4,Circuit de Barcelona-Catalunya,Michael Schumacher,Ferrari,1,Michael Schumacher,4.17,20,8
+113,2003,6,Austrian Grand Prix,2003-05-18,70,Red Bull Ring,Michael Schumacher,Ferrari,1,Michael Schumacher,3.38,20,7
+114,2003,7,Monaco Grand Prix,2003-06-01,6,Circuit de Monaco,Juan Pablo Montoya,Williams,3,Ralf Schumacher,2.15,20,7
+115,2003,8,Canadian Grand Prix,2003-06-15,7,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,3,Ralf Schumacher,2.82,20,9
+116,2003,9,European Grand Prix,2003-06-29,20,Nürburgring,Ralf Schumacher,Williams,3,Kimi Räikkönen,4.47,20,5
+117,2003,10,French Grand Prix,2003-07-06,8,Circuit de Nevers Magny-Cours,Ralf Schumacher,Williams,1,Ralf Schumacher,1.88,20,4
+118,2003,11,British Grand Prix,2003-07-20,9,Silverstone Circuit,Rubens Barrichello,Ferrari,1,Rubens Barrichello,3.18,20,3
+119,2003,12,German Grand Prix,2003-08-03,10,Hockenheimring,Juan Pablo Montoya,Williams,1,Juan Pablo Montoya,3.46,20,7
+120,2003,13,Hungarian Grand Prix,2003-08-24,11,Hungaroring,Fernando Alonso,Renault,1,Fernando Alonso,3.0,20,7
+121,2003,14,Italian Grand Prix,2003-09-14,14,Autodromo Nazionale di Monza,Michael Schumacher,Ferrari,1,Michael Schumacher,3.46,20,7
+122,2003,15,United States Grand Prix,2003-09-28,19,Indianapolis Motor Speedway,Michael Schumacher,Ferrari,7,Kimi Räikkönen,6.45,20,9
+123,2003,16,Japanese Grand Prix,2003-10-12,22,Suzuka Circuit,Rubens Barrichello,Ferrari,1,Rubens Barrichello,4.69,20,4
+90,2004,1,Australian Grand Prix,2004-03-07,1,Albert Park Grand Prix Circuit,Michael Schumacher,Ferrari,1,Michael Schumacher,2.71,20,6
+91,2004,2,Malaysian Grand Prix,2004-03-21,2,Sepang International Circuit,Michael Schumacher,Ferrari,1,Michael Schumacher,2.94,20,4
+92,2004,3,Bahrain Grand Prix,2004-04-04,3,Bahrain International Circuit,Michael Schumacher,Ferrari,1,Michael Schumacher,2.59,20,3
+93,2004,4,San Marino Grand Prix,2004-04-25,21,Autodromo Enzo e Dino Ferrari,Michael Schumacher,Ferrari,2,Jenson Button,3.5,20,4
+94,2004,5,Spanish Grand Prix,2004-05-09,4,Circuit de Barcelona-Catalunya,Michael Schumacher,Ferrari,1,Michael Schumacher,2.77,20,7
+95,2004,6,Monaco Grand Prix,2004-05-23,6,Circuit de Monaco,Jarno Trulli,Renault,1,Jarno Trulli,5.5,20,10
+96,2004,7,European Grand Prix,2004-05-30,20,Nürburgring,Michael Schumacher,Ferrari,1,Michael Schumacher,3.33,20,5
+97,2004,8,Canadian Grand Prix,2004-06-13,7,Circuit Gilles Villeneuve,Michael Schumacher,Ferrari,6,Ralf Schumacher,4.9,20,10
+98,2004,9,United States Grand Prix,2004-06-20,19,Indianapolis Motor Speedway,Michael Schumacher,Ferrari,2,Rubens Barrichello,4.78,20,11
+99,2004,10,French Grand Prix,2004-07-04,8,Circuit de Nevers Magny-Cours,Michael Schumacher,Ferrari,2,Fernando Alonso,2.11,20,2
+100,2004,11,British Grand Prix,2004-07-11,9,Silverstone Circuit,Michael Schumacher,Ferrari,4,Kimi Räikkönen,2.44,20,4
+101,2004,12,German Grand Prix,2004-07-25,10,Hockenheimring,Michael Schumacher,Ferrari,1,Michael Schumacher,3.35,20,3
+102,2004,13,Hungarian Grand Prix,2004-08-15,11,Hungaroring,Michael Schumacher,Ferrari,1,Michael Schumacher,1.93,20,5
+103,2004,14,Belgian Grand Prix,2004-08-29,13,Circuit de Spa-Francorchamps,Kimi Räikkönen,McLaren,10,Jarno Trulli,4.55,20,9
+104,2004,15,Italian Grand Prix,2004-09-12,14,Autodromo Nazionale di Monza,Rubens Barrichello,Ferrari,1,Rubens Barrichello,2.6,20,5
+105,2004,16,Chinese Grand Prix,2004-09-26,17,Shanghai International Circuit,Rubens Barrichello,Ferrari,1,Rubens Barrichello,2.88,20,4
+106,2004,17,Japanese Grand Prix,2004-10-10,22,Suzuka Circuit,Michael Schumacher,Ferrari,1,Michael Schumacher,3.12,20,4
+107,2004,18,Brazilian Grand Prix,2004-10-24,18,Autódromo José Carlos Pace,Juan Pablo Montoya,Williams,2,Rubens Barrichello,2.53,20,3
+71,2005,1,Australian Grand Prix,2005-03-06,1,Albert Park Grand Prix Circuit,Giancarlo Fisichella,Renault,1,Giancarlo Fisichella,4.07,20,5
+72,2005,2,Malaysian Grand Prix,2005-03-20,2,Sepang International Circuit,Fernando Alonso,Renault,1,Fernando Alonso,3.69,20,7
+73,2005,3,Bahrain Grand Prix,2005-04-03,3,Bahrain International Circuit,Fernando Alonso,Renault,1,Fernando Alonso,4.38,20,7
+74,2005,4,San Marino Grand Prix,2005-04-24,21,Autodromo Enzo e Dino Ferrari,Fernando Alonso,Renault,2,Kimi Räikkönen,4.23,20,7
+75,2005,5,Spanish Grand Prix,2005-05-08,4,Circuit de Barcelona-Catalunya,Kimi Räikkönen,McLaren,1,Kimi Räikkönen,2.31,18,5
+76,2005,6,Monaco Grand Prix,2005-05-22,6,Circuit de Monaco,Kimi Räikkönen,McLaren,1,Kimi Räikkönen,3.64,18,4
+77,2005,7,European Grand Prix,2005-05-29,20,Nürburgring,Fernando Alonso,Renault,6,Nick Heidfeld,3.67,20,2
+78,2005,8,Canadian Grand Prix,2005-06-12,7,Circuit Gilles Villeneuve,Kimi Räikkönen,McLaren,7,Jenson Button,6.27,20,9
+79,2005,9,United States Grand Prix,2005-06-19,19,Indianapolis Motor Speedway,Michael Schumacher,Ferrari,5,Jarno Trulli,10.83,20,14
+80,2005,10,French Grand Prix,2005-07-03,8,Circuit de Nevers Magny-Cours,Fernando Alonso,Renault,1,Fernando Alonso,3.13,20,5
+81,2005,11,British Grand Prix,2005-07-10,9,Silverstone Circuit,Juan Pablo Montoya,McLaren,3,Fernando Alonso,2.68,20,1
+82,2005,12,German Grand Prix,2005-07-24,10,Hockenheimring,Fernando Alonso,Renault,3,Kimi Räikkönen,3.56,20,2
+83,2005,13,Hungarian Grand Prix,2005-07-31,11,Hungaroring,Kimi Räikkönen,McLaren,4,Michael Schumacher,3.43,20,6
+84,2005,14,Turkish Grand Prix,2005-08-21,5,Istanbul Park,Kimi Räikkönen,McLaren,1,Kimi Räikkönen,3.27,20,5
+85,2005,15,Italian Grand Prix,2005-09-04,14,Autodromo Nazionale di Monza,Juan Pablo Montoya,McLaren,1,Juan Pablo Montoya,3.2,20,0
+86,2005,16,Belgian Grand Prix,2005-09-11,13,Circuit de Spa-Francorchamps,Kimi Räikkönen,McLaren,2,Juan Pablo Montoya,5.53,20,5
+87,2005,17,Brazilian Grand Prix,2005-09-25,18,Autódromo José Carlos Pace,Juan Pablo Montoya,McLaren,2,Fernando Alonso,3.2,20,5
+88,2005,18,Japanese Grand Prix,2005-10-09,22,Suzuka Circuit,Kimi Räikkönen,McLaren,17,Ralf Schumacher,4.75,20,4
+89,2005,19,Chinese Grand Prix,2005-10-16,17,Shanghai International Circuit,Fernando Alonso,Renault,1,Fernando Alonso,3.81,20,4
+53,2006,1,Bahrain Grand Prix,2006-03-12,3,Bahrain International Circuit,Fernando Alonso,Renault,4,Michael Schumacher,3.72,22,4
+54,2006,2,Malaysian Grand Prix,2006-03-19,2,Sepang International Circuit,Giancarlo Fisichella,Renault,1,Giancarlo Fisichella,4.93,22,8
+55,2006,3,Australian Grand Prix,2006-04-02,1,Albert Park Grand Prix Circuit,Fernando Alonso,Renault,3,Jenson Button,6.23,22,9
+56,2006,4,San Marino Grand Prix,2006-04-23,21,Autodromo Enzo e Dino Ferrari,Michael Schumacher,Ferrari,1,Michael Schumacher,2.75,22,6
+57,2006,5,European Grand Prix,2006-05-07,20,Nürburgring,Michael Schumacher,Ferrari,2,Fernando Alonso,3.46,22,9
+58,2006,6,Spanish Grand Prix,2006-05-14,4,Circuit de Barcelona-Catalunya,Fernando Alonso,Renault,1,Fernando Alonso,2.35,22,5
+59,2006,7,Monaco Grand Prix,2006-05-28,6,Circuit de Monaco,Fernando Alonso,Renault,1,Fernando Alonso,4.65,22,5
+60,2006,8,British Grand Prix,2006-06-11,9,Silverstone Circuit,Fernando Alonso,Renault,1,Fernando Alonso,2.11,22,4
+61,2006,9,Canadian Grand Prix,2006-06-25,7,Circuit Gilles Villeneuve,Fernando Alonso,Renault,1,Fernando Alonso,3.73,22,7
+62,2006,10,United States Grand Prix,2006-07-02,19,Indianapolis Motor Speedway,Michael Schumacher,Ferrari,1,Michael Schumacher,6.0,22,13
+63,2006,11,French Grand Prix,2006-07-16,8,Circuit de Nevers Magny-Cours,Michael Schumacher,Ferrari,1,Michael Schumacher,2.19,22,6
+64,2006,12,German Grand Prix,2006-07-30,10,Hockenheimring,Michael Schumacher,Ferrari,2,Kimi Räikkönen,3.25,22,10
+65,2006,13,Hungarian Grand Prix,2006-08-06,11,Hungaroring,Jenson Button,Honda,14,Kimi Räikkönen,5.85,22,9
+66,2006,14,Turkish Grand Prix,2006-08-27,5,Istanbul Park,Felipe Massa,Ferrari,1,Felipe Massa,3.2,22,7
+67,2006,15,Italian Grand Prix,2006-09-10,14,Autodromo Nazionale di Monza,Michael Schumacher,Ferrari,2,Kimi Räikkönen,3.24,22,5
+68,2006,16,Chinese Grand Prix,2006-10-01,17,Shanghai International Circuit,Michael Schumacher,Ferrari,6,Fernando Alonso,3.0,22,6
+69,2006,17,Japanese Grand Prix,2006-10-08,22,Suzuka Circuit,Fernando Alonso,Renault,5,Felipe Massa,3.06,22,4
+70,2006,18,Brazilian Grand Prix,2006-10-22,18,Autódromo José Carlos Pace,Felipe Massa,Ferrari,1,Felipe Massa,4.47,22,5
+36,2007,1,Australian Grand Prix,2007-03-18,1,Albert Park Grand Prix Circuit,Kimi Räikkönen,Ferrari,1,Kimi Räikkönen,3.29,22,5
+37,2007,2,Malaysian Grand Prix,2007-04-08,2,Sepang International Circuit,Fernando Alonso,McLaren,2,Felipe Massa,3.67,22,4
+38,2007,3,Bahrain Grand Prix,2007-04-15,3,Bahrain International Circuit,Felipe Massa,Ferrari,1,Felipe Massa,1.75,22,6
+39,2007,4,Spanish Grand Prix,2007-05-13,4,Circuit de Barcelona-Catalunya,Felipe Massa,Ferrari,1,Felipe Massa,3.0,22,8
+40,2007,5,Monaco Grand Prix,2007-05-27,6,Circuit de Monaco,Fernando Alonso,McLaren,1,Fernando Alonso,2.63,22,3
+41,2007,6,Canadian Grand Prix,2007-06-10,7,Circuit Gilles Villeneuve,Lewis Hamilton,McLaren,1,Lewis Hamilton,5.75,22,10
+42,2007,7,United States Grand Prix,2007-06-17,19,Indianapolis Motor Speedway,Lewis Hamilton,McLaren,1,Lewis Hamilton,2.65,22,5
+43,2007,8,French Grand Prix,2007-07-01,8,Circuit de Nevers Magny-Cours,Kimi Räikkönen,Ferrari,3,Felipe Massa,2.65,22,5
+44,2007,9,British Grand Prix,2007-07-08,9,Silverstone Circuit,Kimi Räikkönen,Ferrari,2,Lewis Hamilton,2.62,22,6
+45,2007,10,European Grand Prix,2007-07-22,20,Nürburgring,Fernando Alonso,McLaren,2,Kimi Räikkönen,3.69,22,9
+46,2007,11,Hungarian Grand Prix,2007-08-05,11,Hungaroring,Lewis Hamilton,McLaren,1,Lewis Hamilton,1.78,22,4
+47,2007,12,Turkish Grand Prix,2007-08-26,5,Istanbul Park,Felipe Massa,Ferrari,1,Felipe Massa,2.38,22,1
+48,2007,13,Italian Grand Prix,2007-09-09,14,Autodromo Nazionale di Monza,Fernando Alonso,McLaren,1,Fernando Alonso,1.4,22,2
+49,2007,14,Belgian Grand Prix,2007-09-16,13,Circuit de Spa-Francorchamps,Kimi Räikkönen,Ferrari,1,Kimi Räikkönen,1.88,22,5
+50,2007,15,Japanese Grand Prix,2007-09-30,16,Fuji Speedway,Lewis Hamilton,McLaren,1,Lewis Hamilton,5.33,22,7
+51,2007,16,Chinese Grand Prix,2007-10-07,17,Shanghai International Circuit,Kimi Räikkönen,Ferrari,2,Lewis Hamilton,3.82,22,5
+52,2007,17,Brazilian Grand Prix,2007-10-21,18,Autódromo José Carlos Pace,Kimi Räikkönen,Ferrari,3,Felipe Massa,3.07,22,8
+18,2008,1,Australian Grand Prix,2008-03-16,1,Albert Park Grand Prix Circuit,Lewis Hamilton,McLaren,1,Lewis Hamilton,5.0,22,14
+19,2008,2,Malaysian Grand Prix,2008-03-23,2,Sepang International Circuit,Kimi Räikkönen,Ferrari,2,Felipe Massa,2.59,22,5
+20,2008,3,Bahrain Grand Prix,2008-04-06,3,Bahrain International Circuit,Felipe Massa,Ferrari,2,Robert Kubica,2.47,22,3
+21,2008,4,Spanish Grand Prix,2008-04-27,4,Circuit de Barcelona-Catalunya,Kimi Räikkönen,Ferrari,1,Kimi Räikkönen,3.31,22,9
+22,2008,5,Turkish Grand Prix,2008-05-11,5,Istanbul Park,Felipe Massa,Ferrari,1,Felipe Massa,2.29,20,3
+23,2008,6,Monaco Grand Prix,2008-05-25,6,Circuit de Monaco,Lewis Hamilton,McLaren,3,Felipe Massa,4.5,20,6
+24,2008,7,Canadian Grand Prix,2008-06-08,7,Circuit Gilles Villeneuve,Robert Kubica,BMW Sauber,2,Lewis Hamilton,5.31,20,7
+25,2008,8,French Grand Prix,2008-06-22,8,Circuit de Nevers Magny-Cours,Felipe Massa,Ferrari,2,Kimi Räikkönen,2.11,20,1
+26,2008,9,British Grand Prix,2008-07-06,9,Silverstone Circuit,Lewis Hamilton,McLaren,4,Heikki Kovalainen,4.85,20,7
+27,2008,10,German Grand Prix,2008-07-20,10,Hockenheimring,Lewis Hamilton,McLaren,1,Lewis Hamilton,3.53,20,3
+28,2008,11,Hungarian Grand Prix,2008-08-03,11,Hungaroring,Heikki Kovalainen,McLaren,2,Lewis Hamilton,3.0,20,2
+29,2008,12,European Grand Prix,2008-08-24,12,Valencia Street Circuit,Felipe Massa,Ferrari,1,Felipe Massa,1.82,20,3
+30,2008,13,Belgian Grand Prix,2008-09-07,13,Circuit de Spa-Francorchamps,Felipe Massa,Ferrari,2,Lewis Hamilton,3.83,20,2
+31,2008,14,Italian Grand Prix,2008-09-14,14,Autodromo Nazionale di Monza,Sebastian Vettel,Toro Rosso,1,Sebastian Vettel,4.63,20,1
+32,2008,15,Singapore Grand Prix,2008-09-28,15,Marina Bay Street Circuit,Fernando Alonso,Renault,15,Felipe Massa,5.8,20,5
+33,2008,16,Japanese Grand Prix,2008-10-12,16,Fuji Speedway,Fernando Alonso,Renault,4,Lewis Hamilton,3.93,20,5
+34,2008,17,Chinese Grand Prix,2008-10-19,17,Shanghai International Circuit,Lewis Hamilton,McLaren,1,Lewis Hamilton,2.71,20,3
+35,2008,18,Brazilian Grand Prix,2008-11-02,18,Autódromo José Carlos Pace,Felipe Massa,Ferrari,1,Felipe Massa,2.67,20,2
+1,2009,1,Australian Grand Prix,2009-03-29,1,Albert Park Grand Prix Circuit,Jenson Button,Brawn,1,Jenson Button,6.47,20,5
+2,2009,2,Malaysian Grand Prix,2009-04-05,2,Sepang International Circuit,Jenson Button,Brawn,1,Jenson Button,3.17,20,2
+3,2009,3,Chinese Grand Prix,2009-04-19,17,Shanghai International Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.53,20,3
+4,2009,4,Bahrain Grand Prix,2009-04-26,3,Bahrain International Circuit,Jenson Button,Brawn,4,Jarno Trulli,3.16,20,1
+5,2009,5,Spanish Grand Prix,2009-05-10,4,Circuit de Barcelona-Catalunya,Jenson Button,Brawn,1,Jenson Button,2.5,20,6
+6,2009,6,Monaco Grand Prix,2009-05-24,6,Circuit de Monaco,Jenson Button,Brawn,1,Jenson Button,3.4,20,5
+7,2009,7,Turkish Grand Prix,2009-06-07,5,Istanbul Park,Jenson Button,Brawn,2,Sebastian Vettel,1.94,20,2
+8,2009,8,British Grand Prix,2009-06-21,9,Silverstone Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,2.28,20,2
+9,2009,9,German Grand Prix,2009-07-12,20,Nürburgring,Mark Webber,Red Bull,1,Mark Webber,4.5,20,2
+10,2009,10,Hungarian Grand Prix,2009-07-26,11,Hungaroring,Lewis Hamilton,McLaren,4,Fernando Alonso,2.88,19,3
+11,2009,11,European Grand Prix,2009-08-23,12,Valencia Street Circuit,Rubens Barrichello,Brawn,3,Lewis Hamilton,2.0,20,2
+12,2009,12,Belgian Grand Prix,2009-08-30,13,Circuit de Spa-Francorchamps,Kimi Räikkönen,Ferrari,6,Giancarlo Fisichella,3.29,20,6
+13,2009,13,Italian Grand Prix,2009-09-13,14,Autodromo Nazionale di Monza,Rubens Barrichello,Brawn,5,Lewis Hamilton,4.12,20,4
+14,2009,14,Singapore Grand Prix,2009-09-27,15,Marina Bay Street Circuit,Lewis Hamilton,McLaren,1,Lewis Hamilton,2.93,20,6
+15,2009,15,Japanese Grand Prix,2009-10-04,22,Suzuka Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,1.65,20,3
+16,2009,16,Brazilian Grand Prix,2009-10-18,18,Autódromo José Carlos Pace,Mark Webber,Red Bull,2,Rubens Barrichello,5.43,20,6
+17,2009,17,Abu Dhabi Grand Prix,2009-11-01,24,Yas Marina Circuit,Sebastian Vettel,Red Bull,2,Lewis Hamilton,1.89,20,2
+337,2010,1,Bahrain Grand Prix,2010-03-14,3,Bahrain International Circuit,Fernando Alonso,Ferrari,3,Sebastian Vettel,2.0,24,7
+338,2010,2,Australian Grand Prix,2010-03-28,1,Albert Park Grand Prix Circuit,Jenson Button,McLaren,4,Sebastian Vettel,4.07,24,10
+339,2010,3,Malaysian Grand Prix,2010-04-04,2,Sepang International Circuit,Sebastian Vettel,Red Bull,3,Mark Webber,5.41,24,7
+340,2010,4,Chinese Grand Prix,2010-04-18,17,Shanghai International Circuit,Jenson Button,McLaren,5,Sebastian Vettel,3.47,24,7
+341,2010,5,Spanish Grand Prix,2010-05-09,4,Circuit de Barcelona-Catalunya,Mark Webber,Red Bull,1,Mark Webber,3.42,24,5
+342,2010,6,Monaco Grand Prix,2010-05-16,6,Circuit de Monaco,Mark Webber,Red Bull,1,Mark Webber,3.6,24,9
+343,2010,7,Turkish Grand Prix,2010-05-30,5,Istanbul Park,Lewis Hamilton,McLaren,2,Mark Webber,2.3,24,4
+344,2010,8,Canadian Grand Prix,2010-06-13,7,Circuit Gilles Villeneuve,Lewis Hamilton,McLaren,1,Lewis Hamilton,3.05,24,5
+345,2010,9,European Grand Prix,2010-06-27,12,Valencia Street Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.57,24,3
+346,2010,10,British Grand Prix,2010-07-11,9,Silverstone Circuit,Mark Webber,Red Bull,2,Sebastian Vettel,4.3,24,4
+347,2010,11,German Grand Prix,2010-07-25,10,Hockenheimring,Fernando Alonso,Ferrari,2,Sebastian Vettel,1.84,24,5
+348,2010,12,Hungarian Grand Prix,2010-08-01,11,Hungaroring,Mark Webber,Red Bull,2,Sebastian Vettel,3.42,24,5
+349,2010,13,Belgian Grand Prix,2010-08-29,13,Circuit de Spa-Francorchamps,Lewis Hamilton,McLaren,2,Mark Webber,5.2,24,4
+350,2010,14,Italian Grand Prix,2010-09-12,14,Autodromo Nazionale di Monza,Fernando Alonso,Ferrari,1,Fernando Alonso,2.35,24,4
+351,2010,15,Singapore Grand Prix,2010-09-26,15,Marina Bay Street Circuit,Fernando Alonso,Ferrari,1,Fernando Alonso,3.06,24,8
+352,2010,16,Japanese Grand Prix,2010-10-10,22,Suzuka Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,4.5,24,8
+353,2010,17,Korean Grand Prix,2010-10-24,35,Korean International Circuit,Fernando Alonso,Ferrari,3,Sebastian Vettel,4.87,24,9
+354,2010,18,Brazilian Grand Prix,2010-11-07,18,Autódromo José Carlos Pace,Sebastian Vettel,Red Bull,2,Nico Hülkenberg,3.64,24,2
+355,2010,19,Abu Dhabi Grand Prix,2010-11-14,24,Yas Marina Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.14,24,3
+841,2011,1,Australian Grand Prix,2011-03-27,1,Albert Park Grand Prix Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.14,22,8
+842,2011,2,Malaysian Grand Prix,2011-04-10,2,Sepang International Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.12,24,7
+843,2011,3,Chinese Grand Prix,2011-04-17,17,Shanghai International Circuit,Lewis Hamilton,McLaren,3,Sebastian Vettel,2.83,24,1
+844,2011,4,Turkish Grand Prix,2011-05-08,5,Istanbul Park,Sebastian Vettel,Red Bull,1,Sebastian Vettel,2.32,24,2
+845,2011,5,Spanish Grand Prix,2011-05-22,4,Circuit de Barcelona-Catalunya,Sebastian Vettel,Red Bull,2,Mark Webber,3.19,24,3
+846,2011,6,Monaco Grand Prix,2011-05-29,6,Circuit de Monaco,Sebastian Vettel,Red Bull,1,Sebastian Vettel,4.28,23,5
+847,2011,7,Canadian Grand Prix,2011-06-12,7,Circuit Gilles Villeneuve,Jenson Button,McLaren,7,Sebastian Vettel,5.56,24,6
+848,2011,8,European Grand Prix,2011-06-26,12,Valencia Street Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,2.0,24,0
+849,2011,9,British Grand Prix,2011-07-10,9,Silverstone Circuit,Fernando Alonso,Ferrari,3,Mark Webber,4.11,24,5
+850,2011,10,German Grand Prix,2011-07-24,20,Nürburgring,Lewis Hamilton,McLaren,2,Mark Webber,2.45,24,4
+851,2011,11,Hungarian Grand Prix,2011-07-31,11,Hungaroring,Jenson Button,McLaren,3,Sebastian Vettel,3.3,24,4
+852,2011,12,Belgian Grand Prix,2011-08-28,13,Circuit de Spa-Francorchamps,Sebastian Vettel,Red Bull,1,Sebastian Vettel,4.47,24,5
+853,2011,13,Italian Grand Prix,2011-09-11,14,Autodromo Nazionale di Monza,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.33,24,9
+854,2011,14,Singapore Grand Prix,2011-09-25,15,Marina Bay Street Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,2.0,24,3
+855,2011,15,Japanese Grand Prix,2011-10-09,22,Suzuka Circuit,Jenson Button,McLaren,2,Sebastian Vettel,2.57,24,1
+856,2011,16,Korean Grand Prix,2011-10-16,35,Korean International Circuit,Sebastian Vettel,Red Bull,2,Lewis Hamilton,2.24,24,3
+857,2011,17,Indian Grand Prix,2011-10-30,68,Buddh International Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,2.89,24,5
+858,2011,18,Abu Dhabi Grand Prix,2011-11-13,24,Yas Marina Circuit,Lewis Hamilton,McLaren,2,Sebastian Vettel,2.05,24,4
+859,2011,19,Brazilian Grand Prix,2011-11-27,18,Autódromo José Carlos Pace,Mark Webber,Red Bull,2,Sebastian Vettel,2.85,24,4
+860,2012,1,Australian Grand Prix,2012-03-18,1,Albert Park Grand Prix Circuit,Jenson Button,McLaren,2,Lewis Hamilton,4.75,22,6
+861,2012,2,Malaysian Grand Prix,2012-03-25,2,Sepang International Circuit,Fernando Alonso,Ferrari,8,Lewis Hamilton,5.09,24,2
+862,2012,3,Chinese Grand Prix,2012-04-15,17,Shanghai International Circuit,Nico Rosberg,Mercedes,1,Nico Rosberg,3.22,24,1
+863,2012,4,Bahrain Grand Prix,2012-04-22,3,Bahrain International Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,4.14,24,2
+864,2012,5,Spanish Grand Prix,2012-05-13,4,Circuit de Barcelona-Catalunya,Pastor Maldonado,Williams,1,Pastor Maldonado,2.37,24,5
+865,2012,6,Monaco Grand Prix,2012-05-27,6,Circuit de Monaco,Mark Webber,Red Bull,1,Mark Webber,3.69,24,8
+866,2012,7,Canadian Grand Prix,2012-06-10,7,Circuit Gilles Villeneuve,Lewis Hamilton,McLaren,2,Sebastian Vettel,3.14,24,3
+867,2012,8,European Grand Prix,2012-06-24,12,Valencia Street Circuit,Fernando Alonso,Ferrari,11,Sebastian Vettel,6.0,23,4
+868,2012,9,British Grand Prix,2012-07-08,9,Silverstone Circuit,Mark Webber,Red Bull,2,Fernando Alonso,3.05,24,3
+869,2012,10,German Grand Prix,2012-07-22,10,Hockenheimring,Fernando Alonso,Ferrari,1,Fernando Alonso,3.52,24,1
+870,2012,11,Hungarian Grand Prix,2012-07-29,11,Hungaroring,Lewis Hamilton,McLaren,1,Lewis Hamilton,1.64,24,2
+871,2012,12,Belgian Grand Prix,2012-09-02,13,Circuit de Spa-Francorchamps,Jenson Button,McLaren,1,Jenson Button,5.5,24,6
+872,2012,13,Italian Grand Prix,2012-09-09,14,Autodromo Nazionale di Monza,Lewis Hamilton,McLaren,1,Lewis Hamilton,4.14,24,2
+873,2012,14,Singapore Grand Prix,2012-09-23,15,Marina Bay Street Circuit,Sebastian Vettel,Red Bull,3,Lewis Hamilton,3.95,24,5
+874,2012,15,Japanese Grand Prix,2012-10-07,22,Suzuka Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,4.58,24,5
+875,2012,16,Korean Grand Prix,2012-10-14,35,Korean International Circuit,Sebastian Vettel,Red Bull,2,Mark Webber,2.85,24,4
+876,2012,17,Indian Grand Prix,2012-10-28,68,Buddh International Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,2.5,24,2
+877,2012,18,Abu Dhabi Grand Prix,2012-11-04,24,Yas Marina Circuit,Kimi Räikkönen,Lotus F1,4,Lewis Hamilton,5.18,24,7
+878,2012,19,United States Grand Prix,2012-11-18,69,Circuit of the Americas,Lewis Hamilton,McLaren,2,Sebastian Vettel,3.0,24,2
+879,2012,20,Brazilian Grand Prix,2012-11-25,18,Autódromo José Carlos Pace,Jenson Button,McLaren,2,Lewis Hamilton,4.84,24,5
+880,2013,1,Australian Grand Prix,2013-03-17,1,Albert Park Grand Prix Circuit,Kimi Räikkönen,Lotus F1,7,Sebastian Vettel,3.0,22,4
+881,2013,2,Malaysian Grand Prix,2013-03-24,2,Sepang International Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,4.22,22,4
+882,2013,3,Chinese Grand Prix,2013-04-14,17,Shanghai International Circuit,Fernando Alonso,Ferrari,3,Lewis Hamilton,2.11,22,4
+883,2013,4,Bahrain Grand Prix,2013-04-21,3,Bahrain International Circuit,Sebastian Vettel,Red Bull,2,Nico Rosberg,3.62,22,1
+884,2013,5,Spanish Grand Prix,2013-05-12,4,Circuit de Barcelona-Catalunya,Fernando Alonso,Ferrari,5,Nico Rosberg,4.0,22,0
+885,2013,6,Monaco Grand Prix,2013-05-26,6,Circuit de Monaco,Nico Rosberg,Mercedes,1,Nico Rosberg,3.19,22,6
+886,2013,7,Canadian Grand Prix,2013-06-09,7,Circuit Gilles Villeneuve,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.35,22,2
+887,2013,8,British Grand Prix,2013-06-30,9,Silverstone Circuit,Nico Rosberg,Mercedes,2,Lewis Hamilton,4.3,22,2
+888,2013,9,German Grand Prix,2013-07-07,20,Nürburgring,Sebastian Vettel,Red Bull,2,Lewis Hamilton,2.58,22,3
+890,2013,10,Hungarian Grand Prix,2013-07-28,11,Hungaroring,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.63,22,3
+891,2013,11,Belgian Grand Prix,2013-08-25,13,Circuit de Spa-Francorchamps,Sebastian Vettel,Red Bull,2,Lewis Hamilton,3.05,22,3
+892,2013,12,Italian Grand Prix,2013-09-08,14,Autodromo Nazionale di Monza,Sebastian Vettel,Red Bull,1,Sebastian Vettel,1.7,22,2
+893,2013,13,Singapore Grand Prix,2013-09-22,15,Marina Bay Street Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.55,22,2
+894,2013,14,Korean Grand Prix,2013-10-06,35,Korean International Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.55,22,2
+895,2013,15,Japanese Grand Prix,2013-10-13,22,Suzuka Circuit,Sebastian Vettel,Red Bull,2,Mark Webber,2.95,22,3
+896,2013,16,Indian Grand Prix,2013-10-27,68,Buddh International Circuit,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.47,22,3
+897,2013,17,Abu Dhabi Grand Prix,2013-11-03,24,Yas Marina Circuit,Sebastian Vettel,Red Bull,2,Mark Webber,2.57,22,1
+898,2013,18,United States Grand Prix,2013-11-17,69,Circuit of the Americas,Sebastian Vettel,Red Bull,1,Sebastian Vettel,1.9,22,1
+899,2013,19,Brazilian Grand Prix,2013-11-24,18,Autódromo José Carlos Pace,Sebastian Vettel,Red Bull,1,Sebastian Vettel,3.47,22,3
+900,2014,1,Australian Grand Prix,2014-03-16,1,Albert Park Grand Prix Circuit,Nico Rosberg,Mercedes,3,Lewis Hamilton,3.85,22,9
+901,2014,2,Malaysian Grand Prix,2014-03-30,2,Sepang International Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.8,22,7
+902,2014,3,Bahrain Grand Prix,2014-04-06,3,Bahrain International Circuit,Lewis Hamilton,Mercedes,2,Nico Rosberg,3.82,22,5
+903,2014,4,Chinese Grand Prix,2014-04-20,17,Shanghai International Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.55,22,2
+904,2014,5,Spanish Grand Prix,2014-05-11,4,Circuit de Barcelona-Catalunya,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.2,22,2
+905,2014,6,Monaco Grand Prix,2014-05-25,6,Circuit de Monaco,Nico Rosberg,Mercedes,1,Nico Rosberg,5.07,22,8
+906,2014,7,Canadian Grand Prix,2014-06-08,7,Circuit Gilles Villeneuve,Daniel Ricciardo,Red Bull,6,Nico Rosberg,3.14,22,8
+907,2014,8,Austrian Grand Prix,2014-06-22,70,Red Bull Ring,Nico Rosberg,Mercedes,3,Felipe Massa,2.95,22,3
+908,2014,9,British Grand Prix,2014-07-06,9,Silverstone Circuit,Lewis Hamilton,Mercedes,6,Nico Rosberg,3.53,22,5
+909,2014,10,German Grand Prix,2014-07-20,10,Hockenheimring,Nico Rosberg,Mercedes,1,Nico Rosberg,3.0,22,4
+910,2014,11,Hungarian Grand Prix,2014-07-27,11,Hungaroring,Daniel Ricciardo,Red Bull,4,Nico Rosberg,4.69,22,6
+911,2014,12,Belgian Grand Prix,2014-08-24,13,Circuit de Spa-Francorchamps,Daniel Ricciardo,Red Bull,5,Nico Rosberg,3.39,22,4
+912,2014,13,Italian Grand Prix,2014-09-07,14,Autodromo Nazionale di Monza,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.2,22,2
+913,2014,14,Singapore Grand Prix,2014-09-21,15,Marina Bay Street Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.18,22,5
+914,2014,15,Japanese Grand Prix,2014-10-05,22,Suzuka Circuit,Lewis Hamilton,Mercedes,2,Nico Rosberg,3.19,22,1
+915,2014,16,Russian Grand Prix,2014-10-12,71,Sochi Autodrom,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.63,21,2
+916,2014,17,United States Grand Prix,2014-11-02,69,Circuit of the Americas,Lewis Hamilton,Mercedes,2,Nico Rosberg,2.4,18,3
+917,2014,18,Brazilian Grand Prix,2014-11-09,18,Autódromo José Carlos Pace,Nico Rosberg,Mercedes,1,Nico Rosberg,2.53,18,1
+918,2014,19,Abu Dhabi Grand Prix,2014-11-23,24,Yas Marina Circuit,Lewis Hamilton,Mercedes,2,Nico Rosberg,4.18,20,3
+926,2015,1,Australian Grand Prix,2015-03-15,1,Albert Park Grand Prix Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.82,17,6
+927,2015,2,Malaysian Grand Prix,2015-03-29,2,Sepang International Circuit,Sebastian Vettel,Ferrari,2,Lewis Hamilton,2.8,19,4
+928,2015,3,Chinese Grand Prix,2015-04-12,17,Shanghai International Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.0,20,3
+929,2015,4,Bahrain Grand Prix,2015-04-19,3,Bahrain International Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.29,20,3
+930,2015,5,Spanish Grand Prix,2015-05-10,4,Circuit de Barcelona-Catalunya,Nico Rosberg,Mercedes,1,Nico Rosberg,2.22,20,2
+931,2015,6,Monaco Grand Prix,2015-05-24,6,Circuit de Monaco,Nico Rosberg,Mercedes,2,Lewis Hamilton,1.81,19,3
+932,2015,7,Canadian Grand Prix,2015-06-07,7,Circuit Gilles Villeneuve,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.71,20,3
+933,2015,8,Austrian Grand Prix,2015-06-21,70,Red Bull Ring,Nico Rosberg,Mercedes,2,Lewis Hamilton,2.29,20,6
+934,2015,9,British Grand Prix,2015-07-05,9,Silverstone Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.92,20,7
+936,2015,10,Hungarian Grand Prix,2015-07-26,11,Hungaroring,Sebastian Vettel,Ferrari,3,Lewis Hamilton,4.81,20,4
+937,2015,11,Belgian Grand Prix,2015-08-23,13,Circuit de Spa-Francorchamps,Lewis Hamilton,Mercedes,1,Lewis Hamilton,4.06,20,4
+938,2015,12,Italian Grand Prix,2015-09-06,14,Autodromo Nazionale di Monza,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.94,20,2
+939,2015,13,Singapore Grand Prix,2015-09-20,15,Marina Bay Street Circuit,Sebastian Vettel,Ferrari,1,Sebastian Vettel,3.2,20,5
+940,2015,14,Japanese Grand Prix,2015-09-27,22,Suzuka Circuit,Lewis Hamilton,Mercedes,2,Nico Rosberg,3.26,20,1
+941,2015,15,Russian Grand Prix,2015-10-11,71,Sochi Autodrom,Lewis Hamilton,Mercedes,2,Nico Rosberg,5.0,20,5
+942,2015,16,United States Grand Prix,2015-10-25,69,Circuit of the Americas,Lewis Hamilton,Mercedes,2,Nico Rosberg,4.83,20,8
+943,2015,17,Mexican Grand Prix,2015-11-01,32,Autódromo Hermanos Rodríguez,Nico Rosberg,Mercedes,1,Nico Rosberg,1.56,20,4
+944,2015,18,Brazilian Grand Prix,2015-11-15,18,Autódromo José Carlos Pace,Nico Rosberg,Mercedes,1,Nico Rosberg,2.06,20,2
+945,2015,19,Abu Dhabi Grand Prix,2015-11-29,24,Yas Marina Circuit,Nico Rosberg,Mercedes,1,Nico Rosberg,2.26,20,1
+948,2016,1,Australian Grand Prix,2016-03-20,1,Albert Park Grand Prix Circuit,Nico Rosberg,Mercedes,2,Lewis Hamilton,3.44,22,6
+949,2016,2,Bahrain Grand Prix,2016-04-03,3,Bahrain International Circuit,Nico Rosberg,Mercedes,2,Lewis Hamilton,3.88,22,5
+950,2016,3,Chinese Grand Prix,2016-04-17,17,Shanghai International Circuit,Nico Rosberg,Mercedes,1,Nico Rosberg,2.91,22,0
+951,2016,4,Russian Grand Prix,2016-05-01,71,Sochi Autodrom,Nico Rosberg,Mercedes,1,Nico Rosberg,4.11,22,4
+952,2016,5,Spanish Grand Prix,2016-05-15,4,Circuit de Barcelona-Catalunya,Max Verstappen,Red Bull,4,Lewis Hamilton,3.76,22,5
+953,2016,6,Monaco Grand Prix,2016-05-29,6,Circuit de Monaco,Lewis Hamilton,Mercedes,3,Daniel Ricciardo,2.8,20,5
+954,2016,7,Canadian Grand Prix,2016-06-12,7,Circuit Gilles Villeneuve,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.16,22,3
+955,2016,8,European Grand Prix,2016-06-19,73,Baku City Circuit,Nico Rosberg,Mercedes,1,Nico Rosberg,3.33,22,4
+956,2016,9,Austrian Grand Prix,2016-07-03,70,Red Bull Ring,Lewis Hamilton,Mercedes,1,Lewis Hamilton,4.0,20,1
+957,2016,10,British Grand Prix,2016-07-10,9,Silverstone Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.47,22,5
+958,2016,11,Hungarian Grand Prix,2016-07-24,11,Hungaroring,Lewis Hamilton,Mercedes,2,Nico Rosberg,1.9,22,1
+959,2016,12,German Grand Prix,2016-07-31,10,Hockenheimring,Lewis Hamilton,Mercedes,2,Nico Rosberg,1.9,22,2
+960,2016,13,Belgian Grand Prix,2016-08-28,13,Circuit de Spa-Francorchamps,Nico Rosberg,Mercedes,1,Nico Rosberg,4.35,22,5
+961,2016,14,Italian Grand Prix,2016-09-04,14,Autodromo Nazionale di Monza,Nico Rosberg,Mercedes,2,Lewis Hamilton,1.72,22,4
+962,2016,15,Singapore Grand Prix,2016-09-18,15,Marina Bay Street Circuit,Nico Rosberg,Mercedes,1,Nico Rosberg,3.56,22,4
+963,2016,16,Malaysian Grand Prix,2016-10-02,2,Sepang International Circuit,Daniel Ricciardo,Red Bull,4,Lewis Hamilton,3.88,22,6
+964,2016,17,Japanese Grand Prix,2016-10-09,22,Suzuka Circuit,Nico Rosberg,Mercedes,1,Nico Rosberg,2.27,22,0
+965,2016,18,United States Grand Prix,2016-10-23,69,Circuit of the Americas,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.78,22,4
+966,2016,19,Mexican Grand Prix,2016-10-30,32,Autódromo Hermanos Rodríguez,Lewis Hamilton,Mercedes,1,Lewis Hamilton,1.9,22,1
+967,2016,20,Brazilian Grand Prix,2016-11-13,18,Autódromo José Carlos Pace,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.12,22,6
+968,2016,21,Abu Dhabi Grand Prix,2016-11-27,24,Yas Marina Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.06,22,5
+969,2017,1,Australian Grand Prix,2017-03-26,1,Albert Park Grand Prix Circuit,Sebastian Vettel,Ferrari,2,Lewis Hamilton,1.38,19,6
+970,2017,2,Chinese Grand Prix,2017-04-09,17,Shanghai International Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,4.2,20,5
+971,2017,3,Bahrain Grand Prix,2017-04-16,3,Bahrain International Circuit,Sebastian Vettel,Ferrari,3,Valtteri Bottas,2.36,20,6
+972,2017,4,Russian Grand Prix,2017-04-30,71,Sochi Autodrom,Valtteri Bottas,Mercedes,3,Sebastian Vettel,1.81,20,4
+973,2017,5,Spanish Grand Prix,2017-05-14,4,Circuit de Barcelona-Catalunya,Lewis Hamilton,Mercedes,1,Lewis Hamilton,4.12,20,4
+974,2017,6,Monaco Grand Prix,2017-05-28,6,Circuit de Monaco,Sebastian Vettel,Ferrari,2,Kimi Räikkönen,2.6,20,5
+975,2017,7,Canadian Grand Prix,2017-06-11,7,Circuit Gilles Villeneuve,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.5,20,4
+976,2017,8,Azerbaijan Grand Prix,2017-06-25,73,Baku City Circuit,Daniel Ricciardo,Red Bull,10,Lewis Hamilton,5.07,20,6
+977,2017,9,Austrian Grand Prix,2017-07-09,70,Red Bull Ring,Valtteri Bottas,Mercedes,1,Valtteri Bottas,2.75,20,4
+978,2017,10,British Grand Prix,2017-07-16,9,Silverstone Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.12,20,3
+979,2017,11,Hungarian Grand Prix,2017-07-30,11,Hungaroring,Sebastian Vettel,Ferrari,1,Sebastian Vettel,2.12,20,3
+980,2017,12,Belgian Grand Prix,2017-08-27,13,Circuit de Spa-Francorchamps,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.06,20,3
+981,2017,13,Italian Grand Prix,2017-09-03,14,Autodromo Nazionale di Monza,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.11,20,2
+982,2017,14,Singapore Grand Prix,2017-09-17,15,Marina Bay Street Circuit,Lewis Hamilton,Mercedes,5,Sebastian Vettel,5.08,20,8
+983,2017,15,Malaysian Grand Prix,2017-10-01,2,Sepang International Circuit,Max Verstappen,Red Bull,3,Lewis Hamilton,3.17,19,1
+984,2017,16,Japanese Grand Prix,2017-10-08,22,Suzuka Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.87,20,5
+985,2017,17,United States Grand Prix,2017-10-22,69,Circuit of the Americas,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.62,20,4
+986,2017,18,Mexican Grand Prix,2017-10-29,32,Autódromo Hermanos Rodríguez,Max Verstappen,Red Bull,2,Sebastian Vettel,3.47,20,5
+987,2017,19,Brazilian Grand Prix,2017-11-12,18,Autódromo José Carlos Pace,Sebastian Vettel,Ferrari,2,Valtteri Bottas,3.56,20,4
+988,2017,20,Abu Dhabi Grand Prix,2017-11-26,24,Yas Marina Circuit,Valtteri Bottas,Mercedes,1,Valtteri Bottas,1.61,20,2
+989,2018,1,Australian Grand Prix,2018-03-25,1,Albert Park Grand Prix Circuit,Sebastian Vettel,Ferrari,3,Lewis Hamilton,2.33,20,5
+990,2018,2,Bahrain Grand Prix,2018-04-08,3,Bahrain International Circuit,Sebastian Vettel,Ferrari,1,Sebastian Vettel,3.65,20,3
+991,2018,3,Chinese Grand Prix,2018-04-15,17,Shanghai International Circuit,Daniel Ricciardo,Red Bull,6,Sebastian Vettel,2.5,20,0
+992,2018,4,Azerbaijan Grand Prix,2018-04-29,73,Baku City Circuit,Lewis Hamilton,Mercedes,2,Sebastian Vettel,4.69,20,7
+993,2018,5,Spanish Grand Prix,2018-05-13,4,Circuit de Barcelona-Catalunya,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.93,20,6
+994,2018,6,Monaco Grand Prix,2018-05-27,6,Circuit de Monaco,Daniel Ricciardo,Red Bull,1,Daniel Ricciardo,2.41,20,3
+995,2018,7,Canadian Grand Prix,2018-06-10,7,Circuit Gilles Villeneuve,Sebastian Vettel,Ferrari,1,Sebastian Vettel,2.0,20,3
+996,2018,8,French Grand Prix,2018-06-24,34,Circuit Paul Ricard,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.41,20,3
+997,2018,9,Austrian Grand Prix,2018-07-01,70,Red Bull Ring,Max Verstappen,Red Bull,4,Valtteri Bottas,3.8,20,5
+998,2018,10,British Grand Prix,2018-07-08,9,Silverstone Circuit,Sebastian Vettel,Ferrari,2,Lewis Hamilton,2.71,19,5
+999,2018,11,German Grand Prix,2018-07-22,10,Hockenheimring,Lewis Hamilton,Mercedes,14,Sebastian Vettel,4.06,20,4
+1000,2018,12,Hungarian Grand Prix,2018-07-29,11,Hungaroring,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.53,20,3
+1001,2018,13,Belgian Grand Prix,2018-08-26,13,Circuit de Spa-Francorchamps,Sebastian Vettel,Ferrari,2,Lewis Hamilton,3.27,20,5
+1002,2018,14,Italian Grand Prix,2018-09-02,14,Autodromo Nazionale di Monza,Lewis Hamilton,Mercedes,3,Kimi Räikkönen,3.0,20,4
+1003,2018,15,Singapore Grand Prix,2018-09-16,15,Marina Bay Street Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.47,20,1
+1004,2018,16,Russian Grand Prix,2018-09-30,71,Sochi Autodrom,Lewis Hamilton,Mercedes,2,Valtteri Bottas,3.11,20,2
+1005,2018,17,Japanese Grand Prix,2018-10-07,22,Suzuka Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.24,20,3
+1006,2018,18,United States Grand Prix,2018-10-21,69,Circuit of the Americas,Kimi Räikkönen,Ferrari,2,Lewis Hamilton,4.36,20,6
+1007,2018,19,Mexican Grand Prix,2018-10-28,32,Autódromo Hermanos Rodríguez,Max Verstappen,Red Bull,2,Daniel Ricciardo,2.62,20,4
+1008,2018,20,Brazilian Grand Prix,2018-11-11,18,Autódromo José Carlos Pace,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.44,20,2
+1009,2018,21,Abu Dhabi Grand Prix,2018-11-25,24,Yas Marina Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.2,20,5
+1010,2019,1,Australian Grand Prix,2019-03-17,1,Albert Park Grand Prix Circuit,Valtteri Bottas,Mercedes,2,Lewis Hamilton,2.53,20,3
+1011,2019,2,Bahrain Grand Prix,2019-03-31,3,Bahrain International Circuit,Lewis Hamilton,Mercedes,3,Charles Leclerc,3.31,20,4
+1012,2019,3,Chinese Grand Prix,2019-04-14,17,Shanghai International Circuit,Lewis Hamilton,Mercedes,2,Valtteri Bottas,1.76,19,2
+1013,2019,4,Azerbaijan Grand Prix,2019-04-28,73,Baku City Circuit,Valtteri Bottas,Mercedes,1,Valtteri Bottas,1.36,17,3
+1014,2019,5,Spanish Grand Prix,2019-05-12,4,Circuit de Barcelona-Catalunya,Lewis Hamilton,Mercedes,2,Valtteri Bottas,1.06,19,2
+1015,2019,6,Monaco Grand Prix,2019-05-26,6,Circuit de Monaco,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.37,20,1
+1016,2019,7,Canadian Grand Prix,2019-06-09,7,Circuit Gilles Villeneuve,Lewis Hamilton,Mercedes,2,Sebastian Vettel,1.71,19,2
+1017,2019,8,French Grand Prix,2019-06-23,34,Circuit Paul Ricard,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.4,20,0
+1018,2019,9,Austrian Grand Prix,2019-06-30,70,Red Bull Ring,Max Verstappen,Red Bull,2,Charles Leclerc,2.74,19,0
+1019,2019,10,British Grand Prix,2019-07-14,9,Silverstone Circuit,Lewis Hamilton,Mercedes,2,Valtteri Bottas,3.29,20,3
+1020,2019,11,German Grand Prix,2019-07-28,10,Hockenheimring,Max Verstappen,Red Bull,2,Lewis Hamilton,7.07,20,6
+1021,2019,12,Hungarian Grand Prix,2019-08-04,11,Hungaroring,Lewis Hamilton,Mercedes,3,Max Verstappen,2.05,20,1
+1022,2019,13,Belgian Grand Prix,2019-09-01,13,Circuit de Spa-Francorchamps,Charles Leclerc,Ferrari,1,Charles Leclerc,3.88,19,2
+1023,2019,14,Italian Grand Prix,2019-09-08,14,Autodromo Nazionale di Monza,Charles Leclerc,Ferrari,1,Charles Leclerc,3.62,19,3
+1024,2019,15,Singapore Grand Prix,2019-09-22,15,Marina Bay Street Circuit,Sebastian Vettel,Ferrari,3,Charles Leclerc,2.35,20,3
+1025,2019,16,Russian Grand Prix,2019-09-29,71,Sochi Autodrom,Lewis Hamilton,Mercedes,2,Charles Leclerc,2.93,19,5
+1026,2019,17,Japanese Grand Prix,2019-10-13,22,Suzuka Circuit,Valtteri Bottas,Mercedes,3,Sebastian Vettel,2.88,19,3
+1027,2019,18,Mexican Grand Prix,2019-10-27,32,Autódromo Hermanos Rodríguez,Lewis Hamilton,Mercedes,3,Charles Leclerc,2.39,20,2
+1028,2019,19,United States Grand Prix,2019-11-03,69,Circuit of the Americas,Valtteri Bottas,Mercedes,1,Valtteri Bottas,2.0,19,2
+1029,2019,20,Brazilian Grand Prix,2019-11-17,18,Autódromo José Carlos Pace,Max Verstappen,Red Bull,1,Max Verstappen,5.47,20,1
+1030,2019,21,Abu Dhabi Grand Prix,2019-12-01,24,Yas Marina Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.53,20,1
+1031,2020,1,Austrian Grand Prix,2020-07-05,70,Red Bull Ring,Valtteri Bottas,Mercedes,1,Valtteri Bottas,3.77,20,7
+1032,2020,2,Styrian Grand Prix,2020-07-12,70,Red Bull Ring,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.81,19,3
+1033,2020,3,Hungarian Grand Prix,2020-07-19,11,Hungaroring,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.18,18,1
+1034,2020,4,British Grand Prix,2020-08-02,9,Silverstone Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.88,20,3
+1035,2020,5,70th Anniversary Grand Prix,2020-08-09,9,Silverstone Circuit,Max Verstappen,Red Bull,4,Valtteri Bottas,3.11,20,1
+1036,2020,6,Spanish Grand Prix,2020-08-16,4,Circuit de Barcelona-Catalunya,Lewis Hamilton,Mercedes,1,Lewis Hamilton,1.42,20,1
+1037,2020,7,Belgian Grand Prix,2020-08-30,13,Circuit de Spa-Francorchamps,Lewis Hamilton,Mercedes,1,Lewis Hamilton,1.47,20,3
+1038,2020,8,Italian Grand Prix,2020-09-06,14,Autodromo Nazionale di Monza,Pierre Gasly,AlphaTauri,10,Lewis Hamilton,4.12,20,4
+1039,2020,9,Tuscan Grand Prix,2020-09-13,76,Autodromo Internazionale del Mugello,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.17,20,8
+1040,2020,10,Russian Grand Prix,2020-09-27,71,Sochi Autodrom,Valtteri Bottas,Mercedes,3,Lewis Hamilton,2.83,20,2
+1041,2020,11,Eifel Grand Prix,2020-10-11,20,Nürburgring,Lewis Hamilton,Mercedes,2,Valtteri Bottas,4.13,20,5
+1042,2020,12,Portuguese Grand Prix,2020-10-25,75,Autódromo Internacional do Algarve,Lewis Hamilton,Mercedes,1,Lewis Hamilton,2.42,20,1
+1043,2020,13,Emilia Romagna Grand Prix,2020-11-01,21,Autodromo Enzo e Dino Ferrari,Lewis Hamilton,Mercedes,2,Valtteri Bottas,4.07,20,5
+1044,2020,14,Turkish Grand Prix,2020-11-15,5,Istanbul Park,Lewis Hamilton,Mercedes,6,Lance Stroll,5.5,18,2
+1045,2020,15,Bahrain Grand Prix,2020-11-29,3,Bahrain International Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.17,20,2
+1046,2020,16,Sakhir Grand Prix,2020-12-06,3,Bahrain International Circuit,Sergio Pérez,Racing Point,5,Valtteri Bottas,4.0,20,3
+1047,2020,17,Abu Dhabi Grand Prix,2020-12-13,24,Yas Marina Circuit,Max Verstappen,Red Bull,1,Max Verstappen,1.42,20,1
+1052,2021,1,Bahrain Grand Prix,2021-03-28,3,Bahrain International Circuit,Lewis Hamilton,Mercedes,2,Max Verstappen,2.29,19,2
+1053,2021,2,Emilia Romagna Grand Prix,2021-04-18,21,Autodromo Enzo e Dino Ferrari,Max Verstappen,Red Bull,3,Lewis Hamilton,3.06,19,3
+1054,2021,3,Portuguese Grand Prix,2021-05-02,75,Autódromo Internacional do Algarve,Lewis Hamilton,Mercedes,2,Valtteri Bottas,2.26,20,1
+1055,2021,4,Spanish Grand Prix,2021-05-09,4,Circuit de Barcelona-Catalunya,Lewis Hamilton,Mercedes,1,Lewis Hamilton,1.58,20,1
+1056,2021,5,Monaco Grand Prix,2021-05-23,6,Circuit de Monaco,Max Verstappen,Red Bull,2,Charles Leclerc,1.94,20,2
+1057,2021,6,Azerbaijan Grand Prix,2021-06-06,73,Baku City Circuit,Sergio Pérez,Red Bull,6,Charles Leclerc,4.19,20,4
+1059,2021,7,French Grand Prix,2021-06-20,34,Circuit Paul Ricard,Max Verstappen,Red Bull,1,Max Verstappen,2.79,19,0
+1058,2021,8,Styrian Grand Prix,2021-06-27,70,Red Bull Ring,Max Verstappen,Red Bull,1,Max Verstappen,1.72,20,2
+1060,2021,9,Austrian Grand Prix,2021-07-04,70,Red Bull Ring,Max Verstappen,Red Bull,1,Max Verstappen,2.79,20,1
+1061,2021,10,British Grand Prix,2021-07-18,9,Silverstone Circuit,Lewis Hamilton,Mercedes,2,Max Verstappen,1.76,19,2
+1062,2021,11,Hungarian Grand Prix,2021-08-01,11,Hungaroring,Esteban Ocon,Alpine F1 Team,8,Lewis Hamilton,6.0,19,7
+1063,2021,12,Belgian Grand Prix,2021-08-29,13,Circuit de Spa-Francorchamps,Max Verstappen,Red Bull,1,Max Verstappen,0.67,18,0
+1064,2021,13,Dutch Grand Prix,2021-09-05,39,Circuit Park Zandvoort,Max Verstappen,Red Bull,1,Max Verstappen,1.62,18,2
+1065,2021,14,Italian Grand Prix,2021-09-12,14,Autodromo Nazionale di Monza,Daniel Ricciardo,McLaren,2,Max Verstappen,3.2,18,3
+1066,2021,15,Russian Grand Prix,2021-09-26,71,Sochi Autodrom,Lewis Hamilton,Mercedes,4,Lando Norris,4.21,20,1
+1067,2021,16,Turkish Grand Prix,2021-10-10,5,Istanbul Park,Valtteri Bottas,Mercedes,1,Valtteri Bottas,3.9,20,0
+1069,2021,17,United States Grand Prix,2021-10-24,69,Circuit of the Americas,Max Verstappen,Red Bull,1,Max Verstappen,1.59,20,3
+1070,2021,18,Mexico City Grand Prix,2021-11-07,32,Autódromo Hermanos Rodríguez,Max Verstappen,Red Bull,3,Valtteri Bottas,3.33,20,2
+1071,2021,19,São Paulo Grand Prix,2021-11-14,18,Autódromo José Carlos Pace,Lewis Hamilton,Mercedes,10,Valtteri Bottas,1.88,19,2
+1051,2021,20,Qatar Grand Prix,2021-11-21,78,Losail International Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.44,20,2
+1072,2021,21,Saudi Arabian Grand Prix,2021-12-05,77,Jeddah Corniche Circuit,Lewis Hamilton,Mercedes,1,Lewis Hamilton,3.13,20,5
+1073,2021,22,Abu Dhabi Grand Prix,2021-12-12,24,Yas Marina Circuit,Max Verstappen,Red Bull,1,Max Verstappen,3.0,20,5
+1074,2022,1,Bahrain Grand Prix,2022-03-20,3,Bahrain International Circuit,Charles Leclerc,Ferrari,1,Charles Leclerc,4.11,20,1
+1075,2022,2,Saudi Arabian Grand Prix,2022-03-27,77,Jeddah Corniche Circuit,Max Verstappen,Red Bull,4,Sergio Pérez,1.93,19,5
+1076,2022,3,Australian Grand Prix,2022-04-10,1,Albert Park Grand Prix Circuit,Charles Leclerc,Ferrari,1,Charles Leclerc,2.88,20,3
+1077,2022,4,Emilia Romagna Grand Prix,2022-04-24,21,Autodromo Enzo e Dino Ferrari,Max Verstappen,Red Bull,1,Max Verstappen,4.06,19,2
+1078,2022,5,Miami Grand Prix,2022-05-08,79,Miami International Autodrome,Max Verstappen,Red Bull,3,Charles Leclerc,2.87,18,3
+1079,2022,6,Spanish Grand Prix,2022-05-22,4,Circuit de Barcelona-Catalunya,Max Verstappen,Red Bull,2,Charles Leclerc,3.17,20,2
+1080,2022,7,Monaco Grand Prix,2022-05-29,6,Circuit de Monaco,Sergio Pérez,Red Bull,3,Charles Leclerc,2.29,20,3
+1081,2022,8,Azerbaijan Grand Prix,2022-06-12,73,Baku City Circuit,Max Verstappen,Red Bull,3,Charles Leclerc,3.06,20,4
+1082,2022,9,Canadian Grand Prix,2022-06-19,7,Circuit Gilles Villeneuve,Max Verstappen,Red Bull,1,Max Verstappen,3.76,20,3
+1083,2022,10,British Grand Prix,2022-07-03,9,Silverstone Circuit,Carlos Sainz,Ferrari,1,Carlos Sainz,3.71,20,6
+1084,2022,11,Austrian Grand Prix,2022-07-10,70,Red Bull Ring,Charles Leclerc,Ferrari,2,Max Verstappen,2.06,19,3
+1085,2022,12,French Grand Prix,2022-07-24,34,Circuit Paul Ricard,Max Verstappen,Red Bull,2,Charles Leclerc,2.44,20,4
+1086,2022,13,Hungarian Grand Prix,2022-07-31,11,Hungaroring,Max Verstappen,Red Bull,10,George Russell,3.89,19,0
+1087,2022,14,Belgian Grand Prix,2022-08-28,13,Circuit de Spa-Francorchamps,Max Verstappen,Red Bull,14,Carlos Sainz,4.62,18,2
+1088,2022,15,Dutch Grand Prix,2022-09-04,39,Circuit Park Zandvoort,Max Verstappen,Red Bull,1,Max Verstappen,2.22,20,2
+1089,2022,16,Italian Grand Prix,2022-09-11,14,Autodromo Nazionale di Monza,Max Verstappen,Red Bull,7,Charles Leclerc,4.56,20,4
+1091,2022,17,Singapore Grand Prix,2022-10-02,15,Marina Bay Street Circuit,Sergio Pérez,Red Bull,2,Charles Leclerc,3.38,19,6
+1092,2022,18,Japanese Grand Prix,2022-10-09,22,Suzuka Circuit,Max Verstappen,Red Bull,1,Max Verstappen,2.11,20,2
+1093,2022,19,United States Grand Prix,2022-10-23,69,Circuit of the Americas,Max Verstappen,Red Bull,2,Carlos Sainz,3.44,19,3
+1094,2022,20,Mexico City Grand Prix,2022-10-30,32,Autódromo Hermanos Rodríguez,Max Verstappen,Red Bull,1,Max Verstappen,2.37,20,1
+1095,2022,21,São Paulo Grand Prix,2022-11-13,18,Autódromo José Carlos Pace,George Russell,Mercedes,1,George Russell,3.44,19,3
+1096,2022,22,Abu Dhabi Grand Prix,2022-11-20,24,Yas Marina Circuit,Max Verstappen,Red Bull,1,Max Verstappen,2.63,20,1
+1098,2023,1,Bahrain Grand Prix,2023-03-05,3,Bahrain International Circuit,Max Verstappen,Red Bull,1,Max Verstappen,3.35,20,3
+1099,2023,2,Saudi Arabian Grand Prix,2023-03-19,77,Jeddah Corniche Circuit,Sergio Pérez,Red Bull,1,Sergio Pérez,3.28,20,2
+1100,2023,3,Australian Grand Prix,2023-04-02,1,Albert Park Grand Prix Circuit,Max Verstappen,Red Bull,1,Max Verstappen,3.4,18,3
+1101,2023,4,Azerbaijan Grand Prix,2023-04-30,73,Baku City Circuit,Sergio Pérez,Red Bull,3,Charles Leclerc,1.94,18,2
+1102,2023,5,Miami Grand Prix,2023-05-07,79,Miami International Autodrome,Max Verstappen,Red Bull,9,Sergio Pérez,2.9,20,0
+1104,2023,6,Monaco Grand Prix,2023-05-28,6,Circuit de Monaco,Max Verstappen,Red Bull,1,Max Verstappen,1.89,20,2
+1105,2023,7,Spanish Grand Prix,2023-06-04,4,Circuit de Barcelona-Catalunya,Max Verstappen,Red Bull,1,Max Verstappen,3.6,20,0
+1106,2023,8,Canadian Grand Prix,2023-06-18,7,Circuit Gilles Villeneuve,Max Verstappen,Red Bull,1,Max Verstappen,3.83,20,2
+1107,2023,9,Austrian Grand Prix,2023-07-02,70,Red Bull Ring,Max Verstappen,Red Bull,1,Max Verstappen,2.82,18,1
+1108,2023,10,British Grand Prix,2023-07-09,9,Silverstone Circuit,Max Verstappen,Red Bull,1,Max Verstappen,2.94,20,2
+1109,2023,11,Hungarian Grand Prix,2023-07-23,11,Hungaroring,Max Verstappen,Red Bull,2,Lewis Hamilton,3.65,20,3
+1110,2023,12,Belgian Grand Prix,2023-07-30,13,Circuit de Spa-Francorchamps,Max Verstappen,Red Bull,6,Charles Leclerc,2.0,19,2
+1111,2023,13,Dutch Grand Prix,2023-08-27,39,Circuit Park Zandvoort,Max Verstappen,Red Bull,1,Max Verstappen,4.19,19,3
+1112,2023,14,Italian Grand Prix,2023-09-03,14,Autodromo Nazionale di Monza,Max Verstappen,Red Bull,2,Carlos Sainz,2.11,20,2
+1113,2023,15,Singapore Grand Prix,2023-09-17,15,Marina Bay Street Circuit,Carlos Sainz,Ferrari,1,Carlos Sainz,4.67,18,3
+1114,2023,16,Japanese Grand Prix,2023-09-24,22,Suzuka Circuit,Max Verstappen,Red Bull,1,Max Verstappen,1.8,19,4
+1115,2023,17,Qatar Grand Prix,2023-10-08,78,Losail International Circuit,Max Verstappen,Red Bull,1,Max Verstappen,2.94,19,3
+1116,2023,18,United States Grand Prix,2023-10-22,69,Circuit of the Americas,Max Verstappen,Red Bull,6,Charles Leclerc,2.5,16,4
+1117,2023,19,Mexico City Grand Prix,2023-10-29,32,Autódromo Hermanos Rodríguez,Max Verstappen,Red Bull,3,Charles Leclerc,3.62,19,3
+1118,2023,20,São Paulo Grand Prix,2023-11-05,18,Autódromo José Carlos Pace,Max Verstappen,Red Bull,1,Max Verstappen,3.71,19,5
+1119,2023,21,Las Vegas Grand Prix,2023-11-19,80,Las Vegas Strip Street Circuit,Max Verstappen,Red Bull,2,Charles Leclerc,5.63,20,1
+1120,2023,22,Abu Dhabi Grand Prix,2023-11-26,24,Yas Marina Circuit,Max Verstappen,Red Bull,1,Max Verstappen,2.1,20,0
+1121,2024,1,Bahrain Grand Prix,2024-03-02,3,Bahrain International Circuit,Max Verstappen,Red Bull,1,Max Verstappen,2.3,20,0
+1122,2024,2,Saudi Arabian Grand Prix,2024-03-09,77,Jeddah Corniche Circuit,Max Verstappen,Red Bull,1,Max Verstappen,2.17,20,2
+1123,2024,3,Australian Grand Prix,2024-03-24,1,Albert Park Grand Prix Circuit,Carlos Sainz,Ferrari,2,Max Verstappen,2.88,19,2
+1124,2024,4,Japanese Grand Prix,2024-04-07,22,Suzuka Circuit,Max Verstappen,Red Bull,1,Max Verstappen,1.65,20,3
+1125,2024,5,Chinese Grand Prix,2024-04-21,17,Shanghai International Circuit,Max Verstappen,Red Bull,1,Max Verstappen,2.47,20,3
+1126,2024,6,Miami Grand Prix,2024-05-05,79,Miami International Autodrome,Lando Norris,McLaren,5,Max Verstappen,2.79,20,1
+1127,2024,7,Emilia Romagna Grand Prix,2024-05-19,21,Autodromo Enzo e Dino Ferrari,Max Verstappen,Red Bull,1,Max Verstappen,1.89,20,1
+1128,2024,8,Monaco Grand Prix,2024-05-26,6,Circuit de Monaco,Charles Leclerc,Ferrari,1,Charles Leclerc,0.62,20,4
+1129,2024,9,Canadian Grand Prix,2024-06-09,7,Circuit Gilles Villeneuve,Max Verstappen,Red Bull,2,George Russell,3.15,18,5
+1130,2024,10,Spanish Grand Prix,2024-06-23,4,Circuit de Barcelona-Catalunya,Max Verstappen,Red Bull,2,Lando Norris,1.47,19,0
+1131,2024,11,Austrian Grand Prix,2024-06-30,70,Red Bull Ring,George Russell,Mercedes,3,Max Verstappen,3.2,20,0
+1132,2024,12,British Grand Prix,2024-07-07,9,Silverstone Circuit,Lewis Hamilton,Mercedes,2,George Russell,1.76,19,2
+1133,2024,13,Hungarian Grand Prix,2024-07-21,11,Hungaroring,Oscar Piastri,McLaren,2,Lando Norris,2.63,19,0
+1134,2024,14,Belgian Grand Prix,2024-07-28,13,Circuit de Spa-Francorchamps,Lewis Hamilton,Mercedes,3,Charles Leclerc,2.33,20,2
+1135,2024,15,Dutch Grand Prix,2024-08-25,39,Circuit Park Zandvoort,Lando Norris,McLaren,1,Lando Norris,2.53,19,0
+1136,2024,16,Italian Grand Prix,2024-09-01,14,Autodromo Nazionale di Monza,Charles Leclerc,Ferrari,4,Lando Norris,2.0,20,1
+1137,2024,17,Azerbaijan Grand Prix,2024-09-15,73,Baku City Circuit,Oscar Piastri,McLaren,2,Charles Leclerc,3.76,18,1
+1138,2024,18,Singapore Grand Prix,2024-09-22,15,Marina Bay Street Circuit,Lando Norris,McLaren,1,Lando Norris,2.37,20,1
+1139,2024,19,United States Grand Prix,2024-10-20,69,Circuit of the Americas,Charles Leclerc,Ferrari,4,Lando Norris,3.84,20,1
+1140,2024,20,Mexico City Grand Prix,2024-10-27,32,Autódromo Hermanos Rodríguez,Carlos Sainz,Ferrari,1,Carlos Sainz,2.31,19,3
+1141,2024,21,São Paulo Grand Prix,2024-11-03,18,Autódromo José Carlos Pace,Max Verstappen,Red Bull,17,Lando Norris,4.2,19,4
+1142,2024,22,Las Vegas Grand Prix,2024-11-23,80,Las Vegas Strip Street Circuit,George Russell,Mercedes,1,George Russell,2.06,19,2
+1143,2024,23,Qatar Grand Prix,2024-12-01,78,Losail International Circuit,Max Verstappen,Red Bull,2,George Russell,2.73,20,5
+1144,2024,24,Abu Dhabi Grand Prix,2024-12-08,24,Yas Marina Circuit,Lando Norris,McLaren,1,Lando Norris,3.76,20,3

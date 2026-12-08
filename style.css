@@ -1,0 +1,204 @@
+/* Colors */
+:root {
+    --text: #191919;
+    --text-2: #666666;
+    --grid: #e6e6e6;
+    --primary: #de1101;
+    --secondary: #4d4d4d; 
+    --annot: #8a8a8a;
+}
+
+body {
+    margin: 0;
+    background: #f4f5f7;
+    color: var(--text);
+    font: 13px "Helvetica Neue", Arial, sans-serif;
+}
+
+#page {
+    width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0 40px;
+}
+
+#logo {
+    display: block;
+    width: 180px;
+    margin: 6px auto 0;
+}
+
+h1 {
+    font-size: 32px;
+    margin: 10px 0 6px;
+    text-align: center;
+    color: #de1101;
+}
+
+h2 {
+    font-size: 17px;
+    margin: 0 0 4px;
+}
+
+h3 {
+    font-size: 15px;
+    margin: 0 0 8px;
+}
+
+.intro {
+    font-size: 15px;
+    line-height: 1.5;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+    color: #333;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 16px 20px;
+    margin-top: 18px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.card-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.row {
+    display: flex;
+    justify-content: space-between;
+}
+
+#heatCard { width: 560px; }
+#seasonCard { width: 540px; }
+
+.hint, .note {
+    color: var(--text-2);
+    margin: 2px 0 8px;
+    line-height: 1.4;
+}
+
+.summary {
+    font-size: 14px;
+    line-height: 1.45;
+    background: #fdf1f0;
+    border-left: 3px solid var(--primary);
+    padding: 6px 10px;
+    margin: 8px 0;
+}
+
+.controls label {
+    font-weight: bold;
+    margin-right: 6px;
+}
+
+.controls.inline {
+    margin: 6px 0;
+}
+
+select, button {
+    font-size: 13px;
+    padding: 4px 6px;
+}
+
+button {
+    cursor: pointer;
+    margin-left: 8px;
+}
+
+/* View 1 - hidden stuff */
+.brush-controls { visibility: hidden; white-space: nowrap; padding-top: 4px; }
+.brush-controls.active { visibility: visible; }
+#brushStatus { font-weight: bold; color: var(--primary); }
+
+/* Axes */
+.axis path.domain { stroke: #999; }
+.axis .tick line { stroke: #999; }
+.axis .tick text { fill: var(--text-2); font-size: 11px; }
+.gridline line { stroke: var(--grid); }
+.gridline path.domain { display: none; }
+.axis-label { fill: var(--text-2); font-size: 12px; }
+
+/* View 1 - line chart */
+.raw-line {
+    fill: none;
+    stroke: var(--primary);
+    stroke-width: 2px;
+}
+
+.season-dot {
+    fill: var(--primary);
+    stroke: white;
+    stroke-width: 1.5px;
+    cursor: pointer;
+}
+
+.season-dot.outside { fill-opacity: 0.2; }
+.season-dot.selected { fill: var(--secondary); fill-opacity: 1; stroke: var(--text); stroke-width: 2px; }
+
+.annotation line { stroke: var(--annot); stroke-dasharray: 4 3; }
+.annotation text { fill: #444; font-size: 11px; }
+.annotation .year { font-weight: bold; }
+
+
+/* View 2 - heatmap */
+.cell { stroke: white; stroke-width: 1px; }
+.cell:hover { stroke: var(--text); stroke-width: 2px; }
+.diag { fill: none; stroke: var(--text); stroke-dasharray: 3 3; stroke-opacity: 0.5; }
+
+/* View 3 - season */
+.race-dot { stroke: white; stroke-width: 1.5px; cursor: pointer; }
+.race-dot.pole { fill: var(--primary); }
+.race-dot.notpole { fill: var(--secondary); }
+.race-dot.selected { stroke: var(--text); stroke-width: 2.5px; }
+
+.legend-row {
+    color: var(--text-2);
+    margin-top: 4px;
+}
+
+.swatch {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin: 0 4px 0 12px;
+    vertical-align: middle;
+}
+
+.swatch.pole { background: var(--primary); }
+.swatch.notpole { background: var(--secondary); }
+
+#details {
+    border-top: 1px solid var(--grid);
+    margin-top: 10px;
+    padding-top: 10px;
+}
+
+#details table { border-collapse: collapse; width: 100%; }
+#details td { padding: 3px 0; }
+#details td:first-child { color: var(--text-2); width: 190px; }
+
+/* Tooltip */
+#tooltip {
+    position: absolute;
+    pointer-events: none;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    padding: 6px 9px;
+    font-size: 12px;
+    line-height: 1.4;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+    opacity: 0;
+}
+
+footer {
+    margin-top: 20px;
+    color: var(--text-2);
+}
+
+
